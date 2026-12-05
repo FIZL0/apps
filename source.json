@@ -15,18 +15,26 @@
       "iconURL": "https://openmx.dev/icon-1024.png",
       "tintColor": "#8e0f17",
       "category": "games",
-      "version": "0.23.0",
-      "versionDate": "2026-12-04",
-      "downloadURL": "https://github.com/FIZL0/openmx/releases/download/v0.23.0/openmx-ios.ipa",
-      "size": 14487701,
+      "version": "0.24.0",
+      "versionDate": "2026-12-05",
+      "downloadURL": "https://github.com/FIZL0/openmx/releases/download/v0.24.0/openmx-ios.ipa",
+      "size": 14505100,
       "versions": [
         {
-          "date": "2026-12-04",
-          "version": "0.23.0",
-          "downloadURL": "https://github.com/FIZL0/openmx/releases/download/v0.23.0/openmx-ios.ipa",
-          "size": 14487701,
+          "date": "2026-12-05",
+          "version": "0.24.0",
+          "downloadURL": "https://github.com/FIZL0/openmx/releases/download/v0.24.0/openmx-ios.ipa",
+          "size": 14505100,
           "minOSVersion": "15.0",
-          "localizedDescription": "- Coming back to the game on a phone no longer stutters on the first frame.\n- On phones, menus rest at 30 fps to save battery, and go back to full speed at once when you touch or press anything; rides keep the full rate.\n- On Android, the screen itself is asked to slow down while you sit in the menus.\n- In split screen, two planes flown together now hit and push the parked cars and truck, just as one plane does."
+          "localizedDescription": "- The buggy's and baja's driver now sit in the seat, not with their helmet out of the roof; the monster truck's driver sits in its cab.\n- On a computer with the Auto graphics preset, the game now lowers its render scale when the graphics card falls behind, and raises it back when it catches up.\n- On iPhone, the menus and a paused ride now rest at 30 frames a second, saving battery; iOS was still drawing them at 60.\n- A rider's wrecked bike now knocks parked cars and the monster truck about in split screen and online too, as it does in a single-player ride; and parked cars woken by a plane in split screen behave as in a single ride.\n- A parked monster truck hit by wrecked bikes and a fallen rider now bounces more like the original."
+        },
+        {
+          "date": "2026-12-04",
+          "downloadURL": "https://github.com/FIZL0/openmx/releases/download/v0.23.0/openmx-ios.ipa",
+          "localizedDescription": "- Coming back to the game on a phone no longer stutters on the first frame.\n- On phones, menus rest at 30 fps to save battery, and go back to full speed at once when you touch or press anything; rides keep the full rate.\n- On Android, the screen itself is asked to slow down while you sit in the menus.\n- In split screen, two planes flown together now hit and push the parked cars and truck, just as one plane does.",
+          "minOSVersion": "15.0",
+          "size": 14487701,
+          "version": "0.23.0"
         },
         {
           "date": "2026-12-04",
