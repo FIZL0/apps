@@ -1,0 +1,797 @@
+{
+  "name": "FIZL0",
+  "identifier": "io.github.fizl0",
+  "sourceURL": "https://fizl0.github.io/apps/source.json",
+  "website": "https://fizl0.github.io/apps/",
+  "iconURL": "https://avatars.githubusercontent.com/u/48865825?v=4",
+  "subtitle": "Open remasters by FIZL0",
+  "apps": [
+    {
+      "name": "openMX",
+      "bundleIdentifier": "io.github.fizl0.openmx",
+      "developerName": "FIZL0",
+      "subtitle": "A remaster of MX Unleashed (PS2)",
+      "localizedDescription": "MX Unleashed (PS2, 2004) rewritten: the original's physics, tricks and timing, on today's screens. Plays from your own disc image (USA, SLUS-20767), no game data included: put the ISO in Files → On My iPhone → openMX. Touch controls or a controller.",
+      "iconURL": "https://openmx.dev/icon-1024.png",
+      "tintColor": "#8e0f17",
+      "category": "games",
+      "version": "0.23.0",
+      "versionDate": "2026-12-04",
+      "downloadURL": "https://github.com/FIZL0/openmx/releases/download/v0.23.0/openmx-ios.ipa",
+      "size": 14487701,
+      "versions": [
+        {
+          "date": "2026-12-04",
+          "version": "0.23.0",
+          "downloadURL": "https://github.com/FIZL0/openmx/releases/download/v0.23.0/openmx-ios.ipa",
+          "size": 14487701,
+          "minOSVersion": "15.0",
+          "localizedDescription": "- Coming back to the game on a phone no longer stutters on the first frame.\n- On phones, menus rest at 30 fps to save battery, and go back to full speed at once when you touch or press anything; rides keep the full rate.\n- On Android, the screen itself is asked to slow down while you sit in the menus.\n- In split screen, two planes flown together now hit and push the parked cars and truck, just as one plane does."
+        },
+        {
+          "date": "2026-12-04",
+          "downloadURL": "https://github.com/FIZL0/openmx/releases/download/v0.22.0/openmx-ios.ipa",
+          "localizedDescription": "- A ride no longer starts with the rider's arms out for a moment: the rider is seated with hands on the grips from the first frame.\n- On phones, the Phone and Low graphics presets draw freeride map ground much faster.\n- The Auto graphics setting now steps down when frames are missed, and keeps watching for the rest of the ride.\n- The mod store no longer runs out of open files or gets stuck; previews load six at a time.\n- A trick pack installed from the store is switched on after Reload Mods when the Tricks row was on Original.\n- In split screen, bikes now hit and push the parked helicopter.",
+          "minOSVersion": "15.0",
+          "size": 14391069,
+          "version": "0.22.0"
+        },
+        {
+          "date": "2026-12-03",
+          "downloadURL": "https://github.com/FIZL0/openmx/releases/download/v0.21.0/openmx-ios.ipa",
+          "localizedDescription": "- Phone touch controls get a small d-pad, so you can pick up, put down and ride back to session markers\n- The browser's touch controls get the same small d-pad for session markers, and the on-screen display and hints stay clear of it\n- The other games' five machine packs are now on the mod store\n- Riders' bikes are now checked in the original game's order, so online play and replays stay closer to the original after a bike is put away\n- Fix: a monster truck that wakes up now meets the bike's wheels correctly only after the bike looks around afresh, closer to the original's truck collisions\n- Fix: a put-away car no longer stays in the bike's truck list\n- Fix: mods installed from the store now match between players, since the store's own file no longer counts toward a mod's hash",
+          "minOSVersion": "15.0",
+          "size": 14404310,
+          "version": "0.21.0"
+        },
+        {
+          "date": "2026-11-23",
+          "downloadURL": "https://github.com/FIZL0/openmx/releases/download/v0.20.0/openmx-ios.ipa",
+          "localizedDescription": "- The mod store carries every kind of mod: machine packs and handling mods install and upload there too, each checked before it installs\n- MXA Track Studio tracks: drop an .mxatrack file in mods/tracks and ride it (new, and not yet tried on many tracks)\n- Props Put Back (Game Modifiers, off by default): knocked-over props go back when you reset or cross the start line\n- A car you drive now hits and pushes the parked cars, alone and in split screen; a switched car restarts from its own safe spot\n- Split screen: AI riders, a flown plane and thrown riders meet the parked cars, and a downed rider's bike strikes the other riders' bikes\n- Online riders' bodies move as they do offline\n- Phone apps: landscape only, and the screen stays on while anything downloads\n- iPhone Safari: rides on maps with no roads no longer break\n- Big worlds no longer stall for a moment when you come back from the pause",
+          "minOSVersion": "15.0",
+          "size": 14398978,
+          "version": "0.20.0"
+        },
+        {
+          "date": "2026-11-21",
+          "downloadURL": "https://github.com/FIZL0/openmx/releases/download/v0.19.0/openmx-ios.ipa",
+          "localizedDescription": "- Photo mode from the pause menu: freeze the ride, fly a free camera (move, orbit, roll, zoom) and save a full-size picture with no HUD\n- Auto Photos (Settings → Display): pictures taken by themselves at a wreck, a landed trick and the race results screen\n- First-person camera, the disc's own, with the rider's head roll on screen; sliders for head bob, eye height, eye distance and FOV on the Camera page\n- Camera sliders for each camera preset: Angle, Look Lag and Follow Lag\n- Dual-stick leaning (Controls tab, per player): left stick steers, right stick leans, R3 looks back\n- Physics editor (Settings → Ride, off by default): 25 handling knobs for your bike, saved as a handling mod you can also ride online when every rider holds it\n- The parked machines now stay put in play: bikes strike and push the parked cars, the plane and the helicopter, in split screen too\n- AI riders steer round every local player's bike in split screen\n- Races: the outro plays at the finish, the crowd cheers and boos as places change, and each race lays out a fresh grid\n- AI riders' and your rider's grid animations play as the original's in races\n- The Untamed quad's exhaust smoke comes off its exhaust\n- Smoother frames on the desktop and Android",
+          "minOSVersion": "15.0",
+          "size": 14323956,
+          "version": "0.19.0"
+        },
+        {
+          "date": "2026-11-18",
+          "downloadURL": "https://github.com/FIZL0/openmx/releases/download/v0.18.0/openmx-ios.ipa",
+          "localizedDescription": "- Races with AI riders run start to finish: the 30-second board at the lights, laps to the end, the tip popup and fade at the outro, and the results board\n- Career rounds pick their AI rosters as the original does\n- New rider Statistics page (Square on the race pick): your Global and Racing Statistics as the original shows them, in miles or kilometres\n- Every seat in a multiplayer ride flies its own plane or helicopter and wears its own flier picks\n- Car acceleration over 100% keeps a car's nose down and its tires gripping: the baja no longer spins its rear wheels, and the monster truck no longer tips onto its tail\n- Planes flown together knock props across a world's wrap-around edge\n- More dust: foot dust, front tire sprays and exhaust now come off the right spots\n- Each bike's engine note in a race starts as the original's does",
+          "minOSVersion": "15.0",
+          "size": 13904834,
+          "version": "0.18.0"
+        },
+        {
+          "date": "2026-11-18",
+          "downloadURL": "https://github.com/FIZL0/openmx/releases/download/v0.17.0/openmx-ios.ipa",
+          "localizedDescription": "- AI riders race the way the original's do: they follow the track's own racing lines and jump plans, keep laps with the race cards, and draw on the race's one random generator, so a race plays out as the original's\n- Unlock Shop: spend the trick points you have banked on the disc's unlockables, as in the original; bought items are kept with your riders\n- The results screen saves your stats (riding time, distance, preloads, clutches, wrecks) and adds your trick score to your profile's points, and its Restart, Quit and Next buttons work as the original's\n- MX vs. ATV Untamed's quad rides with its own model, materials, rider, engine sounds, dust and camera, and Untamed's sandrail comes as an off-by-default car\n- MX vs. ATV's plane is built with its own weight and balance and hits the ground and props the way that game does; the helicopter's put-back sets it down on the ground\n- MX vs. ATV stunts are timed and scored that game's way on trick-pack rides\n- The baja, buggy and monster truck move their wheels, axles and suspension as in the original, land whole when thrown back from the map's edge, and park at their own track in a world\n- Car acceleration over 100% no longer holds a car in place at its launch, and taken cars no longer stand a tire too high\n- Game Modifiers' gravity and air drag now apply to the helicopter and cars too\n- Props knocked by a plane, bike or car knock into each other, also across a world's wrap-around edge\n- Drop gates lower out of the way once riders pass, on the nature tracks that have them\n- With Air Wrecks off, landing upside down or on your back still wrecks you\n- The stock bike no longer speeds up while coasting or gets flung to top speed when its back wheel spins in the air\n- The bikes' dust comes off the back wheel where the swingarm puts it\n- The Song list groups songs under a heading for each game\n- iPhone: maps draw fully again after you come back to the app",
+          "minOSVersion": "15.0",
+          "size": 13860758,
+          "version": "0.17.0"
+        },
+        {
+          "date": "2026-11-17",
+          "downloadURL": "https://github.com/FIZL0/openmx/releases/download/v0.16.0/openmx-ios.ipa",
+          "localizedDescription": "- **Races have riders to race.** AI riders line up on the grid and race you lap for lap, drawn on the track like any rider. Split-screen players race together in one race, with the AI riders behind them on the grid.\n- The race HUD waves the white flag on the last lap and the checkered flag at the finish, as the original does.\n- **Hall of Fame:** the original's record tables, with name entry when you set a mark and a Hall of Fame screen after the race. Wins, races and records are kept in your rider's profile.\n- **MX vs. ATV's cars can be seen and heard now.** Each car is drawn with its own chassis, tires and chase camera, plays its own engine sound, seats its driver, and throws dirt and dust. Pick one from the new Car row in the Garage (it still needs the cars pack from your own copy of *MX vs. ATV Unleashed*, as in 0.15.0).\n- The buggy and the monster truck show in the Garage's machine tiles with the other machines, and they get back on their wheels after landing on the roof.\n- MX vs. ATV's quad rides online and meets the bikes, online and in split screen.\n- A world mod with no picture gets a top-down map of its ground in the menu.\n- Big worlds use less memory, and give it back while you are in the menus.\n- On a Mac, game pads work.\n- In the browser and on iPhone, you can drag a Controllers card to change which pad is which player.",
+          "minOSVersion": "15.0",
+          "size": 13735980,
+          "version": "0.16.0"
+        },
+        {
+          "date": "2026-11-15",
+          "downloadURL": "https://github.com/FIZL0/openmx/releases/download/v0.15.0/openmx-ios.ipa",
+          "localizedDescription": "- **An early look at MX vs. ATV Unleashed's five cars** (buggy, monster truck, baja, golf cart and sandrail), driven with that game's own physics. They are an addition, off by default, and need your own copy of *MX vs. ATV Unleashed* (PS2): build the cars pack from it with [openmx-mods](https://github.com/FIZL0/openmx-mods)' `import-atv cars`, put it in the game's `mods/machines/` folder and turn Read the Mods Folder on. There is no Garage row for them yet: add a line such as `mxvatv_car = buggy` (or `monstertruck`, `baja`, `golfcart`, `sandrail`) to `settings.txt` beside your disc, then take the car with Switch To Machine on the pause menu. While it's on, Game Modifiers has an MX vs. ATV Cars category for top speed, acceleration, grip and suspension. For now the cars are invisible and silent, and they're offline only. Drawing them, their sound and a Garage row come in a later release.\n- openMX now runs on Apple Silicon Macs (M1 and later): open the .dmg from the release page and drag openMX onto Applications.\n- MX vs. ATV's quad, cars, biplane and Kiowa: the chase camera follows each of them the way MX vs. ATV does, on that machine's own camera settings from its pack.\n- MX vs. ATV's quad: its rider takes that game's own quad poses and plays its stunt moves in the air.",
+          "minOSVersion": "15.0",
+          "size": 13540263,
+          "version": "0.15.0"
+        },
+        {
+          "date": "2026-11-14",
+          "downloadURL": "https://github.com/FIZL0/openmx/releases/download/v0.14.0/openmx-ios.ipa",
+          "localizedDescription": "- Races have other riders: a one-player race puts AI riders in every other lane of the grid (pick how many in Race Setup). They wait behind the gate with you, collide with you, and are counted in your place, the lap ranking and the results board. They are not drawn on screen yet, and after the drop they don't follow the track's racing line yet. Both come in a later release.\n- The start gate drops on screen: when the countdown ends, the gate falls forward on every Supercross and National track.\n- The pause menu has a Garage: change machines from a page of tiles with previews, without leaving the ride. Triangle swaps back to the machine you rode last, and the pause shows a LAST MACHINE box beside Now Playing. The Garage's Machines tab is now a grid of tiles too.\n- MX World on iPhone and iPad: fewer hitches. Coming back from the app switcher and jumping to a marker no longer freeze the ride for a moment.\n- MX Unleashed: WORLD has its tracks spread more evenly, without the long empty stretches at the world's edges.\n- MX vs. ATV's quad (the addition) has its own chase camera, engine sound and tire dirt, and is drawn with working suspension, wheels and handlebars and its rider on it.\n- In MX World, the trucks, knockable props and moving toys of every track are solid now: you can hit them and knock them over.\n- The Air Wrecks help says what it does: with Air Wrecks off, a high nose-first landing is ridden out.",
+          "minOSVersion": "15.0",
+          "size": 13515722,
+          "version": "0.14.0"
+        },
+        {
+          "date": "2026-11-14",
+          "downloadURL": "https://github.com/FIZL0/openmx/releases/download/v0.13.1/openmx-ios.ipa",
+          "localizedDescription": "- iPhone and iPad: music plays again. When another app's audio is playing, the game's music now holds as PAUSED instead of going silent while the menu says it is playing. Press play on the music (Play Music in Settings → Audio, or the pause menu's music player) and the game's music takes over.\n- Supercross stadiums and the nationals have their dirt textures and ground detail again, on every platform. They had been drawn in one flat dirt colour.\n- Races no longer show free ride's challenge markers (the hit event on Los Angeles and other tracks): a race loads none of free ride's events, radar icons or zones.\n- iPhone and iPad: smoother riding. Each picture is now timed to the screen's refresh, which fixes a stutter where the bike and camera moved in uneven steps.\n- Still missing from races: the other riders on the grid and the gate dropping on screen. They come in the next release.",
+          "minOSVersion": "15.0",
+          "size": 13313850,
+          "version": "0.13.1"
+        },
+        {
+          "date": "2026-11-13",
+          "downloadURL": "https://github.com/FIZL0/openmx/releases/download/v0.13.0/openmx-ios.ipa",
+          "localizedDescription": "- Race is on the main menu: pick a Supercross track (named by city, Los Angeles to Atlanta), set up the race and line up behind the gate. The countdown holds every rider until the drop, the HUD shows your lap and place, and the race ends on the results board with tips, Hall of Fame marks and win records.\n- Supercross races no longer throw you off the map at the start. Only the nationals and freestyle maps keep the out-of-bounds edge.\n- The Garage's Bike and Fliers tabs are now one Machines tab, with bike class, bike, paint, driving model and every flier kind. Each player flies their own plane and helicopter picks, and the fliers show on the Garage stage.\n- The Bike tab has a Handling row: ride with the original's handling, or with a trick pack's MX vs. ATV or Untamed handling.\n- Fliers pack skins have names. Switch To Machine on the pause menu can change your flier's skin mid-ride.\n- Fliers work online. A pack's plane can be picked whenever every player in the room has that pack; skins a room doesn't offer are greyed out, with the reason.\n- MX vs. ATV's quad comes as an addition that is off by default. Pick it from the Garage's Quad row, then take it with Switch To Machine on the pause menu. While it's on, Game Modifiers has an ATV category for its top speed, acceleration, grip and suspension. Online, every player's quad has to match the host's pack.\n- Settings → Audio → Songs From turns each game's music on or off.\n- Cars and the Kiowa now wrap round at the edges of a wrapped world instead of being thrown.\n- Android: the ride pauses when the app goes to the background, settings are saved, and the back button works as Escape.\n- Browser on phones (iPhone Safari): fixed \"gpu: encoder state is invalid\" when a ride starts. If WebGPU fails during a ride, the page restarts on WebGL.",
+          "minOSVersion": "15.0",
+          "size": 13228884,
+          "version": "0.13.0"
+        },
+        {
+          "date": "2026-11-06",
+          "downloadURL": "https://github.com/FIZL0/openmx/releases/download/v0.12.0/openmx-ios.ipa",
+          "localizedDescription": "- The Garage has a Fliers tab: pick your plane and helicopter from every installed machine pack (MX Unleashed's own, and MX vs. ATV's Pitts, Spitfire, Kiowa and Little Bird with the fliers pack), with no Fliers setting to turn on. Your old Fliers and Flier Skin settings carry over. Previews, skin buttons and the mid-ride picker come next.\n- The pilot now sits in the Spitfire's and the Little Bird's seat instead of poking out underneath.\n- MX vs. ATV's biplane wrecks and recovers as in that game.\n- Phones and tablets: the speedometer sits top right, right under the FPS counter (or in its place when Show FPS is off).\n- Phones and tablets: the Resume Ride offer is gone.\n- Phones and tablets: a controller you connect always takes over player 1 from the touch pad, mid-ride too.\n- Taking a player's controller away on the Controllers screen now takes that player out of the ride.",
+          "minOSVersion": "15.0",
+          "size": 12897941,
+          "version": "0.12.0"
+        },
+        {
+          "date": "2026-11-05",
+          "downloadURL": "https://github.com/FIZL0/openmx/releases/download/v0.11.0/openmx-ios.ipa",
+          "localizedDescription": "- **New machines: MX vs. ATV Unleashed's biplane and Kiowa.** Turn them on in Settings → Ride: set **Fliers** to *MX vs. ATV* and pick one of the four looks under **Flier Skin** (skins 1–2 are the familiar shape, 3–4 a second model with its own handling). The garage and the pause menu's Switch To Machine then give you that game's own planes and helicopters, flown with its own physics. They need your own copy of *MX vs. ATV Unleashed* (PS2): build the fliers pack from it with [openmx-mods](https://github.com/FIZL0/openmx-mods)' `import-atv fliers` and put it in the game's `mods/machines/` folder (with Read the Mods Folder on). Off by default, and offline only: online rides and rooms still fly MX Unleashed's\n- **Android**: openMX now comes as an Android app (Android 8+, `openmx-android.apk`). Install it, pick your ISO on first start, and play with touch controls or a controller; the game offers its own updates\n- On phones and in the browser with the touch controls, the speedometer and preload meter now sit at the top right, out of your thumbs' way\n- Phones hold the big combined worlds with far less memory, and on the iPhone a world that was loading while you switched apps now finishes its ground when you come back instead of leaving holes\n- MX World's first ride builds about nine times faster (about 20 seconds instead of 3 minutes)\n- The combined Free Ride and Nationals worlds no longer have flat empty patches between maps, and a wrapped world's seam is as narrow as the joins between its maps\n- On the iPhone: the game plays with the ring/silent switch on and alongside other apps' music, its sound comes back after a call or a trip to the home screen, it no longer burns battery while in the background, and a controller keeps its seat after you switch apps\n- Trick packs' extra tricks now go on the simplest buttons first (Cross, Square, then with R1)\n- Delete Preset on Game Modifiers and Cameras now asks before deleting\n- Joining a LAN room by its code no longer sometimes misses the host\n- Uploading a big mod to the mod store no longer reads the whole file into memory first\n- On the Controllers screen you can now drag a controller's card with the mouse onto another seat to move it there, or swap it with the controller already on it.\n- On the iPhone, the menu and ride hints now show PlayStation buttons (✕ ○ □ △) while you play on the on-screen touch controls, as the browser's already did\n- Mod store downloads and uploads now show in a bar at the top of every menu screen, and when they finish you are asked to reload the new mods (now, later with Select on Reload Mods, or when you press Play)\n- With a controller plugged in on desktop, in the browser or on the iPhone, the menu hints now show that controller's buttons once you use it, instead of the keyboard's keys\n- On the iPhone, a swipe up from the bottom of the screen during a ride or in the menus no longer leaves the game straight away: the first swipe only brings up the home bar, and a second one leaves",
+          "minOSVersion": "15.0",
+          "size": 12894773,
+          "version": "0.11.0"
+        },
+        {
+          "date": "2026-11-04",
+          "downloadURL": "https://github.com/FIZL0/openmx/releases/download/v0.10.3/openmx-ios.ipa",
+          "localizedDescription": "- **Big worlds load far faster and use less memory.** \"Every game: one world\" starts riding in about 4 seconds instead of 30, and needs about 1.9 GB instead of 2.7 GB; the other combined worlds load about four times faster. Far-off ground is drawn at lower detail and streams in as you ride, so a Steam Deck no longer runs out of memory on them\n- Track and world pictures in the track pick are made once and kept, instead of being re-shot in the background (which could take a big world's worth of memory)\n- **Fog is now one slider**, from the original's distance out to the whole map, showing how far you can see\n- Settings with three or more choices open a dropdown list\n- A **Button Icons** setting (Auto by default) picks which controller's button pictures the game shows\n- The track pick has a **Favourites** filter in place of Wrecks, and the Worlds filter now lists MX Unleashed's own disc worlds\n- **Game Modifiers by machine:** pick Bike, Biplane, Kiowa, Cars or World and see only that machine's settings; online, the cars' modifiers reach every player's cars\n- A new **Untamed handling** choice rides the bike with MX vs. ATV Untamed's tuning, backflip and 360s\n- Holding R1 with Cross or Square now does the plain trick when there's no R1 version of it, instead of nothing\n- Driven cars bump into the riders' bikes in split screen and online, and a crashed rider's bike gets hit by planes flown into it\n- Knocking props about makes their collision sounds, as in the original\n- A reset (L1+R1 or a wreck's put-back) shows the rider at the new spot at once, camera and all\n- The biplane camera keeps the plane in view through a climb or a loop\n- The splash screen's button hint no longer floats above the bottom of the screen",
+          "minOSVersion": "15.0",
+          "size": 12755435,
+          "version": "0.10.3"
+        },
+        {
+          "date": "2026-11-03",
+          "downloadURL": "https://github.com/FIZL0/openmx/releases/download/v0.10.2/openmx-ios.ipa",
+          "localizedDescription": "- **Fixed: the game crashed when a second player joined** (seen on the Steam Deck). Player 2 can now plug in a pad mid-ride, press Cross or Start, and go straight to split screen; a join that can't be set up now says why in the pause menu instead of closing the game\n- A new **Tricks page in the pause menu** lists every trick your ride has, with its buttons and points, and your own rider performs the one you pick live\n- The Kiowa helicopter crashes as the original's does, its pilot sits and leans as in the original, and a rotor strike throws its blades, which are drawn and land on the ground\n- Driven cars lay tire tracks, keep the camera you start them on, appear on the Camera page and have the original's Lookback Cam\n- Online, every car works for both players (buggy, baja and monster truck, both players driving at once), each followed by its own camera\n- The rider no longer leans twice as far as they should in hard turns\n- A braked bike next to the train is no longer shoved by it\n- A crashed bike wakes and knocks the company truck as in the original, and planes flown together in split screen or online knock props\n- Bailing out of a trick into a wreck starts the fall from the trick's pose, as the original does\n- Browser: the game runs on WebGL2 in Firefox, picking the disc no longer waits on Firefox's storage prompt, mod tracks show their pictures, and the mod store no longer hides a mod for an hour after one failed download",
+          "minOSVersion": "15.0",
+          "size": 12545841,
+          "version": "0.10.2"
+        },
+        {
+          "date": "2026-11-03",
+          "downloadURL": "https://github.com/FIZL0/openmx/releases/download/v0.10.1/openmx-ios.ipa",
+          "localizedDescription": "- **Smoother split screen.** Two players riding no longer rebuild the world around each bike every tick, the rider's body costs a fifth less, and the game steps on its own thread beside the picture, so a split-screen frame costs the slower of the two instead of both together\n- **Cars you drive are drawn**, on every track and world, with their suspension, steering and spinning tires; each has its own chase camera, its own engine sound and its own dust, dirt and exhaust\n- Cars work online: a player can switch into a buggy, monster truck or baja in an online game\n- Trick packs stack: each installed pack has its own On/Off switch under Settings > Ride, and Cross and Square combine with the other trick buttons as the original's do\n- The High preset keeps a far fog (eight times the original's) instead of drawing the whole map; Whole Map is still a Draw Distance choice\n- The version line and the menu's corner just say the version and build\n- A trick lets the rider's body go and takes it back on the original's tick, and a restart fades from the rider as drawn\n- The bike fades into a trick that follows another as the original's does\n- A truck that drives into a parked plane, a wreck or a prop wakes and is knocked about as in the original; a struck truck's cab is thrown as the original throws it\n- A fallen rider's body meets knockable props at rest, the props see the wreck bike and the wreck bike's tumble is thrown by a ball's hit\n- MX vs. ATV handling: the wreck clock and put-back follow MX vs. ATV's\n- Online seats that start in the biplane stand where the offline plane does\n- A plane flown into the ground puffs dust where it hits again",
+          "minOSVersion": "15.0",
+          "size": 12468382,
+          "version": "0.10.1"
+        },
+        {
+          "date": "2026-11-02",
+          "downloadURL": "https://github.com/FIZL0/openmx/releases/download/v0.10.0/openmx-ios.ipa",
+          "localizedDescription": "- **The native sim.** Every download now runs the original's physics on your machine's plain floats instead of copying the PS2's arithmetic: about twice as fast, so split screen on a Steam Deck holds 60 fps. It is no longer bit-for-bit with the original (rides feel the same, but can part by a hair over time). Online games meet only other native builds of the same version, not 0.9.x. A recorded tape now names its sim; tapes from older versions still play, but may drift from what was recorded. The menu's corner and `--version` say \"native sim\"\n- The splash shows a New version notice with its Update, Download or Refresh button, and the build's version (or commit) small in its corner; the website's header shows it too\n- The Kiowa helicopter: park it, switch into it, fly it and wreck it, with its engine, rotor wash and wreck sounds\n- The rider is drawn from the riding ragdoll, with the original's give in the body\n- Knockable props (free06's eyeballs, free09's balls) are knocked by a fallen rider, by the biplane and by each other; the biplanes in split screen and online hit each other\n- Trucks you hit move as physical bodies, and a bike can ride on top of them\n- Flips score as the original's again (the flip-at-the-start scoring is gone)\n- Worlds can be downloaded from the mod store, on the desktop and in the browser, which now sees every mod the store installed; an MX World load can be cancelled\n- The Garage's bike, paint and class pickers answer at once, one step per press\n- MX vs. ATV handling works online: the room carries the Handling setting\n- Under World Sky Global each map keeps its own sunlight\n- Automatic render scale judges by the graphics card's own time, so it no longer drops and stays low\n- Browser: pads the browser does not map keep their d-pad and triggers",
+          "minOSVersion": "15.0",
+          "size": 12267052,
+          "version": "0.10.0"
+        },
+        {
+          "date": "2026-11-02",
+          "downloadURL": "https://github.com/FIZL0/openmx/releases/download/v0.9.5/openmx-ios.ipa",
+          "localizedDescription": "- iPhone: with rotation lock on, the game now opens in landscape, and stays landscape after the phone is put down and picked up again.\n- MX Unleashed's worlds: WORLD (every map at once, the freerides in its middle), the freeride maps and every national. The maps sit much closer together, with smoother ground where they meet, and the track list shows each world's full name.\n- free09's beach balls and other props get knocked around by your bike, and by a tumbling bike after a wreck. The bike's wheels can ride on them.\n- Drive the three cars: switch into one from the pause menu.\n- Split screen and online: a flown biplane and a riding bike now hit each other.\n- Online: put-backs and trick starts now show for the other riders, and a room on a mod track seats only riders with the same mod.\n- Mods: music packs in mods/music/ play alongside the disc's songs, MX vs. ATV Untamed's trick pack loads, and the mod store takes world mods.\n- Flips score the moment they start.\n- Wrecks: the wreck sounds play as in the original, a wrecked bike's suspension springs back, and a thrown rider hits the trees.\n- Geysers and rain start when the bike, not just the rider, rides through them.\n- Biplane: L1+R1 puts it back on its spawn as the original does.\n- The menus no longer slow down by rebuilding their lists every frame.\n- Phones: the speedometer, radar and menu hints stay clear of the touch controls.\n- Browser: if WebGPU fails, the page restarts on WebGL2 instead of stopping, and Settings has a log for bug reports with a Save log button.",
+          "minOSVersion": "15.0",
+          "size": 12091308,
+          "version": "0.9.5"
+        },
+        {
+          "date": "2026-10-31",
+          "downloadURL": "https://github.com/FIZL0/openmx/releases/download/v0.9.4/openmx-ios.ipa",
+          "localizedDescription": "- Linux / Steam Deck: the sound is no longer late. It now plays straight to the sound card (about 25 ms) instead of through `pw-cat`, which held 100 ms or more and drifted later the longer you played.\n- Windows: sound plays again (the sound device was closed right after it opened).\n- Steam Deck: picking your disc image no longer leaves a black screen; the game restarts itself after the pick.",
+          "minOSVersion": "15.0",
+          "size": 11826841,
+          "version": "0.9.4"
+        },
+        {
+          "date": "2026-10-31",
+          "downloadURL": "https://github.com/FIZL0/openmx/releases/download/v0.9.3/openmx-ios.ipa",
+          "localizedDescription": "- Linux / Steam Deck: `add-to-steam.sh` in the download adds openMX to Steam with its own artwork (library capsule, banner, logo and icon). On the Deck, double-click it in Desktop Mode.",
+          "minOSVersion": "15.0",
+          "size": 11827132,
+          "version": "0.9.3"
+        },
+        {
+          "date": "2026-10-31",
+          "downloadURL": "https://github.com/FIZL0/openmx/releases/download/v0.9.2/openmx-ios.ipa",
+          "localizedDescription": "- iPhone and iPad: the main menu now says when a newer openMX is out, and Download opens its page. Mod store links open in Safari too.",
+          "minOSVersion": "15.0",
+          "size": 11826668,
+          "version": "0.9.2"
+        },
+        {
+          "date": "2026-10-31",
+          "downloadURL": "https://github.com/FIZL0/openmx/releases/download/v0.9.1/openmx-ios.ipa",
+          "localizedDescription": "- openMX runs on Windows 10 and 11: unzip and drop your disc image on openmx.exe. Xbox, PlayStation (DualShock 4, DualSense) and Steam pads, sound and the in-game updater work there as on Linux.\n- The Linux download has the game's icon (openmx.png) beside it, for a launcher or a Steam shortcut.",
+          "minOSVersion": "15.0",
+          "size": 11713148,
+          "version": "0.9.1"
+        },
+        {
+          "date": "2026-10-30",
+          "downloadURL": "https://github.com/FIZL0/openmx/releases/download/v0.9.0/openmx-ios.ipa",
+          "localizedDescription": "- iPhone/iPad: a Frame Limit of 60 or 30 holds steady now; 0.2.5 still dropped the odd frame on the big world maps.",
+          "minOSVersion": "15.0",
+          "size": 11716815,
+          "version": "0.9.0"
+        },
+        {
+          "date": "2026-10-30",
+          "downloadURL": "https://github.com/FIZL0/openmx/releases/download/v0.2.5/openmx-ios.ipa",
+          "localizedDescription": "- Shadows on All no longer adds the baked hill shadows from 0.2.4; the hills look as they did before\n- iPhone/iPad: the game now fills the whole screen — the picture and the menus' backgrounds run under the Dynamic Island, the HUD and menus keep clear of the island but not of the home bar, and the home bar fades away while you play.\n- iPhone/iPad: a Frame Limit of 60 (or 30) now runs the screen at that rate, so a 120 Hz iPhone no longer judders at 60 fps.",
+          "minOSVersion": "15.0",
+          "size": 11718118,
+          "version": "0.2.5"
+        },
+        {
+          "date": "2026-10-30",
+          "downloadURL": "https://github.com/FIZL0/openmx/releases/download/v0.2.4/openmx-ios.ipa",
+          "localizedDescription": "- A wrecked rider lets go of the throttle: the engine drops to idle instead of driving on\n- The bike and rider keep their shadow while respawning\n- Players collide with each other in split screen and online: bike into bike, bike into a plane, plane into plane\n- A crash no longer scores the trick you were doing\n- FMX freestyle maps no longer throw you off or play the shootoff sound\n- Two-player split screen starts side by side\n- Game modifier and camera presets can be saved over\n- Modded maps have categories (freestyle and others), with a filter in the mod store's Browse and in the map pick\n- With Shadows on All, hills and terrain cast shadows\n- The bike's tyre no longer turns yellow on some modded maps, such as West Junction\n- The web build picks up USB and Bluetooth controllers\n- No Quit on the iPhone (close it from the app switcher); the web says \"Back to Launcher\"",
+          "minOSVersion": "15.0",
+          "size": 11724807,
+          "version": "0.2.4"
+        },
+        {
+          "date": "2026-10-30",
+          "downloadURL": "https://github.com/FIZL0/openmx/releases/download/v0.2.3/openmx-ios.ipa",
+          "localizedDescription": "- iPhone/iPad: no longer stuck at 30 fps; the game now runs up to the screen's own rate (60, or 120 on ProMotion) when the phone keeps up.\n- Mod store: texture packs — a Texture Packs tab, a Pack Order page, and uploading your own pack.\n- The two MX Unleashed worlds are now built straight from your disc.\n- A single track's radar no longer shows a map name; only worlds name their maps.",
+          "minOSVersion": "15.0",
+          "size": 11683361,
+          "version": "0.2.3"
+        },
+        {
+          "date": "2026-10-30",
+          "downloadURL": "https://github.com/FIZL0/openmx/releases/download/v0.2.2/openmx-ios.ipa",
+          "localizedDescription": "- iPhone/iPad: after a screenshot, if the controller goes quiet, a message says to tap the screen to get it working again (it stays away while the controller still works).\n- iPhone rumble: a wreck shakes the controller, or the phone.\n- Touch pad: MODIFIER sits left of BRAKE, and the iPhone's pad is laid out like the web's.\n- Shadows: Off/On/All plus a Shadow Quality of Original/Low/High; long shadows no longer vanish or pop in.\n- Worlds: disc maps draw their roads and ruts.\n- The wreck body no longer vanishes.\n- Web: the disc's songs play in the page.\n- Mod store: rules shown once, Download All, a QWERTY keyboard.\n- Show FPS option; lighter phone settings that keep shadows and fog.",
+          "minOSVersion": "15.0",
+          "size": 11513818,
+          "version": "0.2.2"
+        },
+        {
+          "date": "2026-10-30",
+          "downloadURL": "https://github.com/FIZL0/openmx/releases/download/v0.2.1/openmx-ios.ipa",
+          "localizedDescription": "- iPhone and other phones: the menu text is readable again (0.2.0 drew it as broken pieces of letters).",
+          "minOSVersion": "15.0",
+          "size": 11469877,
+          "version": "0.2.1"
+        },
+        {
+          "date": "2026-10-30",
+          "downloadURL": "https://github.com/FIZL0/openmx/releases/download/v0.2.0/openmx-ios.ipa",
+          "localizedDescription": "- Video settings have presets: Auto picks one for your device (desktop, Steam Deck, phone, browser), or choose High, Medium, Low, Deck or Phone yourself. On Auto, the first seconds of a ride lower the render scale and shadows until it runs smoothly.\n- A new app and site icon.\n- A controller that comes unplugged keeps its seat: plug it back in and it rides as the same player.\n- iPhone: the on-screen touch pad hides once the Controllers screen gives every seat to a controller.\n- Online: the teleport menu names the other players instead of showing their connection ids.\n- Mod store: every mod in your folder can be uploaded, including ones made from your own disc.\n- iPhone: the log from the previous launch is kept beside the current one, to help with bug reports.\n- The browser version recovers when the game download is cut off while loading.",
+          "minOSVersion": "15.0",
+          "size": 11470933,
+          "version": "0.2.0"
+        },
+        {
+          "date": "2026-10-29",
+          "downloadURL": "https://github.com/FIZL0/openmx/releases/download/v0.1.0/openmx-ios.ipa",
+          "localizedDescription": "- The first release of openMX. Ride MX Unleashed's free-ride worlds and race tracks with the original's bike, rider, tricks and wrecks, ported from the game and checked tick for tick against it, plus the biplane and the other machines from the pause menu's Switch To Machine.\n- Play in the browser at openmx.dev (nothing to install, phones and tablets included, with touch controls), or download it for Linux and the Steam Deck. The desktop build updates itself when a new release is out.\n- Ride together: split screen on one machine, or online with a room code or over your local network.\n- Mods: extra tracks, trick packs and music, from the mods folder or the in-game mod store.\n- iPhone and iPad: add openMX to Feather, AltStore or SideStore in one tap at openmx.dev/ios.html, then install it and get every update from the app.\n- Bring your own disc: openMX reads your own MX Unleashed (USA) disc image on your device. No game data is included or uploaded.",
+          "minOSVersion": "15.0",
+          "size": 11443412,
+          "version": "0.1.0"
+        }
+      ],
+      "screenshots": {
+        "iphone": [
+          {
+            "imageURL": "https://openmx.dev/shots/ride-free06.jpg",
+            "width": 1600,
+            "height": 900
+          },
+          {
+            "imageURL": "https://openmx.dev/shots/air-cancan.jpg",
+            "width": 1600,
+            "height": 900
+          },
+          {
+            "imageURL": "https://openmx.dev/shots/road-free09.jpg",
+            "width": 1600,
+            "height": 900
+          },
+          {
+            "imageURL": "https://openmx.dev/shots/wreck.jpg",
+            "width": 1600,
+            "height": 900
+          },
+          {
+            "imageURL": "https://openmx.dev/shots/split-4p.jpg",
+            "width": 1600,
+            "height": 900
+          },
+          {
+            "imageURL": "https://openmx.dev/shots/menu-main.jpg",
+            "width": 1600,
+            "height": 900
+          }
+        ]
+      },
+      "screenshotURLs": [
+        "https://openmx.dev/shots/ride-free06.jpg",
+        "https://openmx.dev/shots/air-cancan.jpg",
+        "https://openmx.dev/shots/road-free09.jpg",
+        "https://openmx.dev/shots/wreck.jpg",
+        "https://openmx.dev/shots/split-4p.jpg",
+        "https://openmx.dev/shots/menu-main.jpg"
+      ]
+    },
+    {
+      "name": "OpenTennis",
+      "bundleIdentifier": "io.github.fizl0.hst",
+      "developerName": "FIZL0",
+      "subtitle": "A remaster of Hot Shots Tennis (PS2)",
+      "localizedDescription": "A remaster of Hot Shots Tennis (PS2). Plays from your own disc image (SCUS-97610): put the ISO in Files → On My iPhone → OpenTennis.",
+      "iconURL": "https://opentennis.dev/icon-180.png",
+      "tintColor": "#2fae4a",
+      "category": "games",
+      "version": "2.0.0",
+      "versionDate": "2026-12-05",
+      "downloadURL": "https://github.com/FIZL0/opentennis/releases/download/v2.0.0/opentennis-ios.ipa",
+      "size": 45717277,
+      "versions": [
+        {
+          "version": "2.0.0",
+          "date": "2026-12-05",
+          "downloadURL": "https://github.com/FIZL0/opentennis/releases/download/v2.0.0/opentennis-ios.ipa",
+          "size": 45717277,
+          "minOSVersion": "15.0",
+          "localizedDescription": "- New main menu: big colour tiles that zoom into the screen they open, with a court backdrop that changes every half minute.\n- Challenge mode: numbered matches in classes with set opponents, courts and rules. Win to unlock characters, costumes, courts and umpires.\n- Gauntlet mode: beat computer players one after another, each a rank harder, until you lose. Singles or doubles.\n- Tournament mode: draw a knockout cup for your friends and play it match by match, singles or doubles teams.\n- Daily challenge: one tough five-match run a day, the same for everyone, with an online leaderboard.\n- Online Team up: play Gauntlet, Challenge or the Daily challenge with a friend against the computer.\n- Online tournaments: everyone sees the same bracket and watches the other matches live.\n- Online lobbies are quicker to find and join, and your lobby code stays the same all session.\n- Character select: add computer players to empty slots, move players between slots, and pick Singles or Doubles from the Play menu.\n- A free controller can take over a computer player's seat mid-match from the pause menu.\n- Continue shows your saved matches and tournaments as cards, and replays your last match.\n- The ball spins in flight, players cast sharp shadows, and the courts' crowds, plane and fish come to life as in the original.\n- Sharper Game, Set, Match! and result banners at any resolution.\n- Controller rumble is on by default.\n- Settings → Save Bug Report saves one file that helps fix a problem.\n- Fixes for phones (Safe Area, touch controls covering the menu), Adreno GPUs and the iOS and Android builds."
+        },
+        {
+          "version": "1.10.0",
+          "date": "2026-11-29",
+          "downloadURL": "https://github.com/FIZL0/opentennis/releases/download/v1.10.0/opentennis-ios.ipa",
+          "size": 43103028,
+          "minOSVersion": "15.0",
+          "localizedDescription": "- The new Steam Controller now works, whether you start the game from Steam or on its own, and when started from Steam (including on Wayland desktops on Linux) the game uses your Steam Input controller layout for menus and play.\n- Controllers on Windows, Mac and Linux are read a new way: more controllers work out of the box, and each controller gets exactly one player slot whether or not the game is started from Steam.\n- On muOS handhelds, the face buttons work correctly again: A confirms and B goes back."
+        },
+        {
+          "version": "1.9.2",
+          "date": "2026-11-23",
+          "downloadURL": "https://github.com/FIZL0/opentennis/releases/download/v1.9.2/opentennis-ios.ipa",
+          "size": 43110523,
+          "minOSVersion": "15.0",
+          "localizedDescription": "- Rushed and early-prepared swings now play at the original's speed, and doubles computer players read their partner's racket at the right moment, so they position themselves like the original in more rallies.\n- Doubles computer players now start their run to the ball on the frame they swing, as in the original, instead of a frame late.\n- Doubles computer players read their partner's stance correctly after a change of stance or a run, so they position themselves like the original in more rallies.\n- Doubles matches now start with clouds in the sky like the original, and every match's opening weather and random events line up with the original's from the first point.\n- A ball that hits a player now bounces off them, and ends the point, on the same frame as in the original.\n- A player who dives now stays down as long as in the original before getting up, and gets up turning the right way.\n- A ball struck the moment after it bounces out now stays in play, as in the original.\n- Doubles computer players choose where to lob like the original when an opponent stands deeper than their partner.\n- A server starts their next serve from where they tossed the ball, as in the original.\n- Players step evenly into a smash, as in the original, instead of in a rush at the end.\n- A player hit by the ball is knocked back, as in the original.\n- Celebrating or disappointed players no longer walk through their partner.\n- A diver bumped by their partner stops sliding, as in the original.\n- Doubles computer players finish their run a moment later when a creature on the court is hit, as in the original."
+        },
+        {
+          "version": "1.9.1",
+          "date": "2026-11-23",
+          "downloadURL": "https://github.com/FIZL0/opentennis/releases/download/v1.9.1/opentennis-ios.ipa",
+          "size": 43108201,
+          "minOSVersion": "15.0",
+          "localizedDescription": "- The match stats screen shows its numbers in plain white text again.\n- The Default graphics preset is now called Medium.\n- Touch controls: the on-screen stick gives a faint tick each time it moves into a new direction, like notches on a gate.\n- Touch controls: the hidden □ button no longer vibrates when tapped during a match.\n- Fixed thin lines splitting the end-of-match buttons and bars at some screen sizes (notably iPhone).\n- Computer players in doubles now hold their follow-through after a shot until they move off, and turn into their first steps as in the original."
+        },
+        {
+          "version": "1.9.0",
+          "date": "2026-11-23",
+          "downloadURL": "https://github.com/FIZL0/opentennis/releases/download/v1.9.0/opentennis-ios.ipa",
+          "size": 43086512,
+          "minOSVersion": "15.0",
+          "localizedDescription": "- New pause menu: live match stats beside it, and one \"Quit\" that asks whether to save.\n- The end screen now matches the rest of the game's look, with the real \"Game, Set, Match!\" banner.\n- Score boards name each character, and the stats show who played them (your name, 1P or COM).\n- Smoother start to the winners' ceremony on slower devices like the Steam Deck.\n- The net no longer cuts across the screen in close-up cut-aways after a point."
+        },
+        {
+          "version": "1.8.7",
+          "date": "2026-11-22",
+          "downloadURL": "https://github.com/FIZL0/opentennis/releases/download/v1.8.7/opentennis-ios.ipa",
+          "size": 43059942,
+          "minOSVersion": "15.0",
+          "localizedDescription": "- The end of a match is one screen: final scores and stats with Rematch, New Match and Menu right under them.\n- Smoother winners' celebration and result screen on handhelds and low-power PCs, with no stutter or name-tag flash going into it.\n- Split screen no longer slows down during a match.\n- The Show FPS counter has an outline instead of a shadow, so it reads on any background."
+        },
+        {
+          "version": "1.8.6",
+          "date": "2026-11-21",
+          "downloadURL": "https://github.com/FIZL0/opentennis/releases/download/v1.8.6/opentennis-ios.ipa",
+          "size": 43016702,
+          "minOSVersion": "15.0",
+          "localizedDescription": "- On phones, a Frame Limit of Uncapped now stays Uncapped: changing settings from the pause menu no longer quietly put it back to 60 fps."
+        },
+        {
+          "version": "1.8.5",
+          "date": "2026-11-21",
+          "downloadURL": "https://github.com/FIZL0/opentennis/releases/download/v1.8.5/opentennis-ios.ipa",
+          "size": 43035115,
+          "minOSVersion": "15.0",
+          "localizedDescription": "- Phones and tablets: tapping the screen to start no longer leaves the on-screen buttons and stick doing nothing; the first press on them takes over from the taps."
+        },
+        {
+          "version": "1.8.4",
+          "date": "2026-11-20",
+          "downloadURL": "https://github.com/FIZL0/opentennis/releases/download/v1.8.4/opentennis-ios.ipa",
+          "size": 43027170,
+          "minOSVersion": "15.0",
+          "localizedDescription": "- The Continue screen's saved-match cards match the rest of the menus: bigger, with the score on the pause menu's score board and every player's face and name, and no longer cut off the court name or when the match was saved, at any screen shape.\n- iPhone and Android: tapping the screen over and over while the game opens no longer leaves the on-screen controls dead. A button or stick stuck on a finger the phone lost track of frees itself the next time you touch it.\n- iPhone and Android: the on-screen controls appear only after you tap the title screen to start, and that tap has to land away from the screen's edges and corners, so a finger holding the phone doesn't start the game.\n- Playing in a phone's browser: the on-screen controls likewise appear only after you tap the title screen to start."
+        },
+        {
+          "version": "1.8.3",
+          "date": "2026-11-20",
+          "downloadURL": "https://github.com/FIZL0/opentennis/releases/download/v1.8.3/opentennis-ios.ipa",
+          "size": 43050706,
+          "minOSVersion": "15.0",
+          "localizedDescription": "- Online matches no longer fall out of sync when the weather changes during a match.\n- Online, small differences in the crowd, ambient sounds or the sun's glare between the two machines can no longer throw a match out of sync.\n- Beta builds now download from beta.opentennis.dev/download instead of the GitHub releases list, so launchers only offer real releases."
+        },
+        {
+          "version": "1.8.2",
+          "date": "2026-11-19",
+          "downloadURL": "https://github.com/FIZL0/opentennis/releases/download/v1.8.2/opentennis-ios.ipa",
+          "size": 43033478,
+          "minOSVersion": "15.0",
+          "localizedDescription": "- iPhone: the on-screen controls no longer stop working if you touch the screen just as the game finds your disc image.\n- iPhone/iPad: once your disc image is in place, the waiting screen now fades straight into the menu, so it's clear the disc was found."
+        },
+        {
+          "version": "1.8.1",
+          "date": "2026-11-19",
+          "downloadURL": "https://github.com/FIZL0/opentennis/releases/download/v1.8.1/opentennis-ios.ipa",
+          "size": 43011910,
+          "minOSVersion": "15.0",
+          "localizedDescription": "- Saving a match works on iPhone and iPad.\n- Online: quicker controls against far-away players, and opponents and the ball glide instead of jumping when the connection catches up.\n- Online: new Netplay Delay setting (Settings → Online & Mods) to trade quicker controls for smoother opponents.\n- Online: touch controls no longer make the other players jump around.\n- Online: going out of sync shows a short note instead of covering the match.\n- Tapping outside the pause menu no longer closes it."
+        },
+        {
+          "version": "1.8.0",
+          "date": "2026-11-19",
+          "downloadURL": "https://github.com/FIZL0/opentennis/releases/download/v1.8.0/opentennis-ios.ipa",
+          "size": 42985324,
+          "minOSVersion": "15.0",
+          "localizedDescription": "- Save and Quit from the pause menu, then pick the match back up from Continue on the main menu (the browser version too).\n- After a match: Rematch, New Match (picks kept) or back to the menu.\n- Online matches can be resumed after a player drops or the host saves, with everyone back in their seats.\n- Phones no longer lock the screen during a match."
+        },
+        {
+          "version": "1.7.3",
+          "date": "2026-11-18",
+          "downloadURL": "https://github.com/FIZL0/opentennis/releases/download/v1.7.3/opentennis-ios.ipa",
+          "size": 42807583,
+          "minOSVersion": "15.0",
+          "localizedDescription": "- Smoother first loads on iPhone, iPad and Mac."
+        },
+        {
+          "version": "1.7.2",
+          "date": "2026-11-18",
+          "downloadURL": "https://github.com/FIZL0/opentennis/releases/download/v1.7.2/opentennis-ios.ipa",
+          "size": 42792924,
+          "minOSVersion": "15.0",
+          "localizedDescription": "- Online matches between players far apart play more smoothly: the other player's moves jump around much less on long-distance connections.\n- Online, one slow ping just before the match starts no longer makes the controls lag for the whole match.\n- Online, each player's lobby card now says whether their connection is Direct or Relayed next to their ping, so you can tell when it's going through a relay server and adding delay.\n- iPhone: the screen that tells you where to put your disc image shows again on first launch instead of the app closing.\n- Diving players stretch their arm and turn their racket toward the ball exactly as far as in the original, and hold it through the whole dive; in doubles the computer partner reacts to that racket as the original does.\n- Players reach for the ball with their arm and step into it when they smash, as in the original.\n- Computer players take as long as in the original to recover from a dive or a missed swing, and doubles players sometimes hold their spot a little longer after a shot instead of always rushing back.\n- A computer server's partner holds their spot until the serve is hit, and in doubles computer players read each serve after the first point the way the original does.\n- Ground strokes hit above the height of a rising ball now go where they would in the original instead of being pulled toward the middle.\n- A player caught deep behind the baseline when a point ends steps forward to where the original puts them for the celebration."
+        },
+        {
+          "version": "1.7.1",
+          "date": "2026-11-17",
+          "downloadURL": "https://github.com/FIZL0/opentennis/releases/download/v1.7.1/opentennis-ios.ipa",
+          "size": 42761637,
+          "minOSVersion": "15.0",
+          "localizedDescription": "- Graphics settings now apply at once, even mid-match.\n- Voice Language changes are heard straight away.\n- The tennis ball is lit brightly like the original.\n- Disc settings moved to Gameplay → Add Disc, and the Base Disc list no longer skips rows."
+        },
+        {
+          "version": "1.7.0",
+          "date": "2026-11-17",
+          "downloadURL": "https://github.com/FIZL0/opentennis/releases/download/v1.7.0/opentennis-ios.ipa",
+          "size": 42649346,
+          "minOSVersion": "15.0",
+          "localizedDescription": "- The Japanese disc (Minna no Tennis) can now be played: matches follow that version's own rules (serves timed like ground strokes, no special serve or counter shots, the red landing marker on serves too), and the menus show plain English where that disc has no English text\n- The European disc (SCES-54535) now plays offline at 60 Hz. On its own its shots are worked out again for 60 Hz, very close to the original but not exact (the main menu says so); with your US disc image in the same folder it plays exactly like the US game while keeping the European menus, text and voices\n- New Settings → Gameplay → Rules: when another release's disc is in the same folder as yours, choose whether matches play the US game or the Japanese one. Online, the lobby always plays its host's choice\n- New Settings → Gameplay → Base Disc on computers (when you have more than one release's disc): choose which disc the game runs from for its menus, text and default rules; the game restarts on it and the others stay available for Rules and Voice Language\n- New Voice Language setting (Settings → Sound): players, umpire and crowd can speak English (Europe), French, Italian, German, Spanish or Japanese from the European or Japanese disc. Add a disc with Settings → Sound → Add Voices, or just keep its image in the same folder as your game disc (on phones and tablets, the game's folder) and it's found at start. Add-on characters and umpires with lines in other languages follow it too. Only you hear it and the match plays the same\n- Online, US and Japanese disc players can now play each other: the match plays by the host's disc's rules, the lobby list shows whose rules a lobby plays, and joining one with other rules shows how they differ. Everyone keeps their own voices and text, and a player who drops out can rejoin\n- Online, discs are now checked by whether they play the same game as the host's rather than being byte-identical copies, so disc images are checked too, and a disc that plays differently is turned away with a message naming both discs\n- New Settings → Controls → Swap: trades Cross and Circle (A and B) everywhere, in matches and menus; the on-screen button icons follow\n- New Settings → Gameplay → Match Rumble (off by default): your controller rumbles on a mistimed or framed hit, ticks on a sweet-spot hit, and thumps when a hard serve lands or the ball hits you\n- Phones and tablets: the touch controls' Vibration setting moved to the new Gameplay page in Settings\n- The game uses far less CPU during matches, especially on many-core desktops, with steadier frame pacing; menus and the pause screen draw less while nothing moves\n- Phones use less battery and run cooler: graphics presets stop at 60 fps on iPhone and Android (90 or 120 only if you pick them), and Low Power Mode / battery saver holds the game to 60\n- Computer players now play more exactly like the original: they settle their serve as the ball is tossed, their serves fly as the original's do, their returns and rally shots aim exactly where the original's do, and a player who guessed the serve's direction aims its return as far as the original does\n- Players no longer slide too far sideways stepping into a ground stroke or volley\n- Doubles: computer players start every point from the original's court positions, so they cover the same side and move back as in the original game\n- When a serve swing misses the toss, the dropped ball now bounces with its sound\n- iPhone/iPad: the game no longer crashes on first launch before a disc image has been added\n- Players' faces no longer go blank after choosing another release under Rules"
+        },
+        {
+          "version": "1.6.5",
+          "date": "2026-11-15",
+          "downloadURL": "https://github.com/FIZL0/opentennis/releases/download/v1.6.5/opentennis-ios.ipa",
+          "size": 40657320,
+          "minOSVersion": "15.0",
+          "localizedDescription": "- iPhone and Android: the game always fills the screen; the Window display mode is gone there (on iPhone it shrank the game into a corner and blew up the controls)"
+        },
+        {
+          "version": "1.6.4",
+          "date": "2026-11-15",
+          "downloadURL": "https://github.com/FIZL0/opentennis/releases/download/v1.6.4/opentennis-ios.ipa",
+          "size": 40658524,
+          "minOSVersion": "15.0",
+          "localizedDescription": "- On Mac, the very first match no longer stutters while its graphics get ready: they are prepared in the menu, as on later runs.\n- OpenTennis now runs on Apple Silicon Macs (M1 and later): open the .dmg from the release page and drag OpenTennis onto Applications.\n- VSync is now on by default, for a steady frame rate without tearing; choosing a graphics preset no longer turns it off."
+        },
+        {
+          "version": "1.6.3",
+          "date": "2026-11-14",
+          "downloadURL": "https://github.com/FIZL0/opentennis/releases/download/v1.6.3/opentennis-ios.ipa",
+          "size": 40658339,
+          "minOSVersion": "15.0",
+          "localizedDescription": "- After the winners' celebration, the Game, Set, Match screen now cuts to a close view of the players and slowly circles them, as in the original, instead of freezing on the celebration's wide last shot.\n- Android: players no longer go invisible or smear across the court on phones with older Snapdragon graphics (such as the Adreno 730 in the Snapdragon 8+ Gen 1).\n- Settings → Graphics has a new Rendering option: Hardware (your graphics chip, fastest) or Software (drawn on the processor: much slower, but it looks the same everywhere), for when players, courts or effects look wrong or go missing. It asks first, then restarts the game. Software works on Windows, Linux and Steam Deck (the game brings its own software renderer there, updates included) and in browsers that offer one; phones and tablets are too slow to draw the game on the processor, so they stay on Hardware."
+        },
+        {
+          "version": "1.6.2",
+          "date": "2026-11-06",
+          "downloadURL": "https://github.com/FIZL0/opentennis/releases/download/v1.6.2/opentennis-ios.ipa",
+          "size": 40613998,
+          "minOSVersion": "15.0",
+          "localizedDescription": "- The spectator's \"This is it!\" shout before a smash now sounds like the original: it was using the other of its two voices.\n- At a change of ends, the next server no longer shows up lying on the ground in their last pose for a moment: they are already standing ready at their new end."
+        },
+        {
+          "version": "1.6.1",
+          "date": "2026-11-03",
+          "downloadURL": "https://github.com/FIZL0/opentennis/releases/download/v1.6.1/opentennis-ios.ipa",
+          "size": 40609046,
+          "minOSVersion": "15.0",
+          "localizedDescription": "- iPhone: the home bar hides again after turning the phone to portrait and back.\n- A server who stands still after a serve no longer stutters as the follow-through settles into the ready stance.\n- Split screen runs faster, especially on phones."
+        },
+        {
+          "version": "1.6.0",
+          "date": "2026-10-31",
+          "downloadURL": "https://github.com/FIZL0/opentennis/releases/download/v1.6.0/opentennis-ios.ipa",
+          "size": 40606741,
+          "minOSVersion": "15.0",
+          "localizedDescription": "- Linux / Steam Deck: the sound comes in about 35 ms after the hit instead of about 150 ms.\n- Steam Deck: the disc picker works in Gaming Mode (zenity/kdialog), and the game restarts itself after importing the disc instead of staying black."
+        },
+        {
+          "version": "1.5.9",
+          "date": "2026-10-31",
+          "downloadURL": "https://github.com/FIZL0/opentennis/releases/download/v1.5.9/opentennis-ios.ipa",
+          "size": 40608691,
+          "minOSVersion": "15.0",
+          "localizedDescription": "- Linux / Steam Deck: `add-to-steam.sh` in the download adds OpenTennis to Steam with its own artwork (library capsule, banner, logo and icon). On the Deck, double-click it in Desktop Mode."
+        },
+        {
+          "version": "1.5.8",
+          "date": "2026-10-30",
+          "downloadURL": "https://github.com/FIZL0/opentennis/releases/download/v1.5.8/opentennis-ios.ipa",
+          "size": 40611900,
+          "minOSVersion": "15.0",
+          "localizedDescription": "- On phones and tablets, a controller now asks \"Use it for 1P?\" before taking over from the touch controls.\n- The touch controls now go away once a controller takes over 1P."
+        },
+        {
+          "version": "1.5.7",
+          "date": "2026-10-30",
+          "downloadURL": "https://github.com/FIZL0/opentennis/releases/download/v1.5.7/opentennis-ios.ipa",
+          "size": 40637633,
+          "minOSVersion": "15.0",
+          "localizedDescription": "- The player name keyboard is back to the A–Z layout, and it shows on phones and tablets too.\n- Join by code now uses the same keyboard popup as the online name, with a Paste key.\n- On iPhone, \"Tap screen to resume controller\" now only shows after a screenshot, not after switching apps."
+        },
+        {
+          "version": "1.5.6",
+          "date": "2026-10-30",
+          "downloadURL": "https://github.com/FIZL0/opentennis/releases/download/v1.5.6/opentennis-ios.ipa",
+          "size": 40622105,
+          "minOSVersion": "15.0",
+          "localizedDescription": "- On-screen keyboards now use a QWERTY layout.\n- Phones: tapping a player on the Controllers screen no longer adds a keyboard player you can't remove.\n- Phones: pressing a button on a controller now switches to it straight away.\n- With a safe area (phone notch or the Safe Area setting): the fade at the end of a match and the black screen when you leave now cover the whole screen.\n- With a safe area: the menu's title tab now reaches the edge of the screen.\n- iPhone: after a screenshot, a message tells you to tap the screen to get your controller working again.\n- iPhone: the game now starts by itself once you add your disc image. No need to close and reopen it."
+        },
+        {
+          "version": "1.5.5",
+          "date": "2026-10-30",
+          "downloadURL": "https://github.com/FIZL0/opentennis/releases/download/v1.5.5/opentennis-ios.ipa",
+          "size": 40646715,
+          "minOSVersion": "15.0",
+          "localizedDescription": "- Android: the start screen now looks like the main menu, with a Help page and a progress bar while the disc is copied.\n- Desktop: the first-start disc picker is now your system's own file dialog (it also works on Windows and macOS now).\n- The highlighted button on the main menu now gently pulses in and out.\n- On the disc start screen, Escape, Backspace and K now go back from Help instead of opening the file picker.\n- iPhone and iPad: if you installed OpenTennis with AltStore, SideStore or TrollStore, Update now opens that app to install the new version; otherwise it opens the release page as before.\n- Custom characters that sit down on a seat after a game or in an emote line up with their seat again, instead of sitting turned off it.\n- Online lobbies: your player's name tag now shows your online name until you pick a name (a default \"Player\" keeps 1P–4P).\n- Online lobbies: while someone is still downloading, Start says Downloading… and the countdown only begins once everyone has finished; the wait (and the countdown) can be cancelled.\n- iPhone and iPad: Settings → Online & Mods → Updates now shows what installed the game and how it was signed, to help us support more installers. It stays on your device.\n- Computer players' second serves now use their usual strong toss as often as in the original, instead of always a soft one.\n- Computer players no longer swing early on their serves: a well-timed computer serve now hits the sweet spot as often as in the original, so their topspin and slice serves come out more often.\n- iPhone: with rotation lock on, the game now stays in landscape after you put the phone down and pick it up again, and starts in landscape next time too, instead of sometimes turning to portrait."
+        },
+        {
+          "version": "1.5.4",
+          "date": "2026-10-29",
+          "downloadURL": "https://github.com/FIZL0/opentennis/releases/download/v1.5.4/opentennis-ios.ipa",
+          "size": 40535611,
+          "minOSVersion": "15.0",
+          "localizedDescription": "- Menu Size above 100% now makes every menu bigger, not just some: the title screen, main menu, Online, the lobby list, the code keyboard, Extras and all the Settings pages. On a smaller or narrower window, lists scroll and side panels make room, and long dropdowns show a page at a time instead of squeezing their text.\n- On the Mods page, a character's picture now sits beside its stats card, like on character select, instead of inside the name banner.\n- Players move smoothly on high-refresh screens: the blend between moves, the racket arm after a serve and the free hand going onto the racket no longer step or snap, and the body no longer stops for a moment as the serve hands over to the next move.\n- Custom characters move more naturally: they no longer dip after a serve's follow-through, their free hand is no longer dragged toward the racket during clapping and other celebrations, and long hair no longer flies up at the start or end of an emote or when cutting from one move to the next.\n- On some added courts, the ground's painted patches and shadows no longer show through a racket's strings when the player stands at the far end.\n- The sweat drop, \"...\" and swirl over a player who lost the point now clear once the celebration ends, instead of hanging on through the change of ends."
+        },
+        {
+          "version": "1.5.3",
+          "date": "2026-10-28",
+          "downloadURL": "https://github.com/FIZL0/opentennis/releases/download/v1.5.3/opentennis-ios.ipa",
+          "size": 40548113,
+          "minOSVersion": "15.0",
+          "localizedDescription": "- Fixed left-handed characters showing their face through the back of their head.\n- iPhone: with rotation lock on, the game stays in landscape.\n- The website's iPhone button now opens the one-tap install page."
+        },
+        {
+          "version": "1.5.2",
+          "date": "2026-10-28",
+          "downloadURL": "https://github.com/FIZL0/opentennis/releases/download/v1.5.2/opentennis-ios.ipa",
+          "size": 40566776,
+          "minOSVersion": "15.0",
+          "localizedDescription": "- Fixed custom characters showing the court through their hair and faces on iPhone, iPad and Mac.\n- Fixed the stats box on a custom character's page being drawn on solid black, which hid the stat names."
+        },
+        {
+          "version": "1.5.1",
+          "date": "2026-10-28",
+          "downloadURL": "https://github.com/FIZL0/opentennis/releases/download/v1.5.1/opentennis-ios.ipa",
+          "size": 40517809,
+          "minOSVersion": "15.0",
+          "localizedDescription": "- iPhone and iPad: add OpenTennis to Feather, AltStore or SideStore in one tap at opentennis.dev/ios.html, then install it and get every update from the app."
+        },
+        {
+          "version": "1.5.0",
+          "date": "2026-10-28",
+          "downloadURL": "https://github.com/FIZL0/opentennis/releases/download/v1.5.0/opentennis-ios.ipa",
+          "size": 40518335,
+          "minOSVersion": "15.0",
+          "localizedDescription": "- New download for handhelds with PortMaster (muOS, ROCKNIX, Knulli and others): opentennis.zip installs OpenTennis as a port. Put your Hot Shots Tennis (USA) ISO in ports/opentennis/ and the first start imports it; settings and saves stay in that folder.\n- The ARM Linux build now runs on handhelds without a desktop, such as the Anbernic RG34XX SP on muOS or Knulli, instead of quitting at start: start it from Ports and play with the handheld's own buttons. Low-end handhelds like the RG34XX may still struggle to run it smoothly.\n- Handhelds run matches a little faster, and a new Potato graphics preset (or the new Court Life switch in the advanced graphics options) leaves out the crowd, the small props and the costumes' sway for the weakest devices. While Auto is on, the Preset row shows which preset it picked, such as \"Auto (Phone)\".\n- In the browser (iPhones especially) a match loads much faster and freezes far less often, and the behind-the-player camera no longer stalls the first time your player turns see-through.\n- Playing in a phone's browser shows only the touch buttons' hints in the menus, not keyboard keys, as the phone apps do.\n- In the browser, the Save log button for bug reports is bigger, sits below the touch pad's Select and Start, lights up and buzzes when pressed, and says Saved when done.\n- On iPhone and iPad the game now plays its sound even with the silent switch on.\n- Online: while the relay isn't reachable, the lobby's Copy long code button copies the full join code, so players on the same network or who can reach you directly can still join with Join by Code.\n- Online: a player on the Random card now shows their face in the score panel instead of a blank circle.\n- On three of the courts a spectator now shouts \"This is it!\" when you run under a lob to smash it, as in the original; while they shout, the applause after the point is skipped.\n- Custom characters emoting in a match keep facing the way they stand instead of spinning around."
+        },
+        {
+          "version": "1.4.5",
+          "date": "2026-10-28",
+          "downloadURL": "https://github.com/FIZL0/opentennis/releases/download/v1.4.5/opentennis-ios.ipa",
+          "size": 42830709,
+          "minOSVersion": "15.0",
+          "localizedDescription": "- Online → Adhoc: phones and computers on the same Wi-Fi or hotspot can play in a browser, no install, from the address and QR code shown on screen. The page loads your disc and characters straight from your computer, keeps nothing on their device and joins your lobby by itself; a controller they pick up takes over from the touch controls. If your PC's firewall is in the way, the Adhoc card says so and how to let guests in (on Linux, the exact command).\n- New download for ARM64 Linux (aarch64): unpack it, put your ISO in the OpenTennis folder and run OpenTennis.sh.\n- Players now turn their heads to follow the ball during rallies, as in the original, resting after the point and in celebrations and emotes; a ball can now hit a player's head where it's turned.\n- New Graphics setting, Character Shading (on by default on computers; off in the browser, on phones, on the Low presets and in Original Mode): soft, smooth shade in the players' creases, under the chin, the skirt and the arms. Character previews and loading with it on are fast.\n- Graphics → Resolution is now Render Scale (it only changes the 3D scene: menus and the HUD stay sharp) and goes down to 33% and 25%. When a match runs far too slowly, Auto graphics drops the render scale straight away and turns off anti-aliasing, halves character detail and turns on the other speed-ups in the same step.\n- In the browser, anti-aliasing is now off by default, and players who never changed their graphics are switched to Auto.\n- Character select: each grade is a meter with new letter tiles (a sparkling S, and a \"?\" for a hidden pick); the play style sits beside the name, and the hand and costume show only in their buttons, which lose the pointing hand. Once a player locks in, their card swaps the roster for a clean summary with roomier stats, the same in local games as online.\n- A new version is now offered (or, with Updates set to Always, installed) right on the title screen, with its download progress shown there.\n- Custom characters can hit their serves, strokes, volleys or smashes harder (up to about 268 mph), higher or flatter (with more or less topspin) while landing in the same place, or with a ready-made style: cannon, laser, heavy, moonball or soft. They can also hit each shot like a different stock character, and the Mods page says whose serve, strokes, volleys or smash they borrow.\n- Every grade on a custom character's select card now reflects how it really plays (shot speed, whose serve it has), up to S when it beats the whole roster, in online lobbies too.\n- Custom characters with their own shot power or arc, a bigger body, or a faster swing or run can now be picked in online matches.\n- Custom characters now turn after a point like the original characters, so post-point shots show them from the front, already facing their opponent; they no longer spin around when they emote on the character select screen.\n- A custom character's mouth eases back into its animation when a spoken emote line ends, instead of snapping.\n- Reload on the Mods page now brings installed, updated and removed mods in without restarting the game (phones and the browser included); characters you'd picked stay picked.\n- Online, keeping a character you downloaded from another player installs it as the store's mod when that's where it came from, so it gets updates; downloads you don't keep are cleared the next time you start the game. A downloaded character is no longer downloaded again when its owner brings a newer version to another lobby, it shows its face in the score panel, and going back to the lobby after a match with it no longer crashes the game.\n- Clearer wording online when another player picks a mod you don't have: the character card, the download question, the lobby's Start line and the setting all say plainly what happens. A Random pick no longer gives away which mod it drew.\n- Online lobbies show each player's platform and controller icons beside their name instead of over their character, and a Random court shows as Random to everyone until the match starts.\n- Online, a controller can take over as player 1 in the lobby even after you typed the join code on the keyboard, and the controller that picked Join by Code stays player 1 when you press Enter on the keyboard.\n- Court props the ball or a player knocks over stay down until the next point, and in Miyabi Grove an umbrella you walk under stays lowered while you stand there.\n- On the indoor court, the net's shadow is a soft shade instead of a strip of fine stripes along its foot.\n- With the alternate camera, shadows of fences, walls and stands no longer pop in and out as the camera moves behind the baseline.\n- On custom courts with a distant city or landscape around them, the ball's dark outline no longer disappears in front of it at the far end.\n- With a Safe Area margin set, the score panel's strips past the margin vanish with the rest of the panel when a rally starts, instead of lingering a frame.\n- Switching your monitor's display mode (or unplugging a monitor) no longer closes the game.\n- On the website, a controller can move between the buttons (d-pad or stick), press them (A) and start the game (Start); turning the frame log on or off takes effect at once.\n- In the browser, Save log tells you where the log file went (usually your Downloads folder), and saved logs are also kept on the site's page under Storage, next to any desync reports, each with a Download button."
+        },
+        {
+          "version": "1.4.0",
+          "date": "2026-10-27",
+          "downloadURL": "https://github.com/FIZL0/opentennis/releases/download/v1.4.0/opentennis-ios.ipa",
+          "size": 40319925,
+          "minOSVersion": "15.0",
+          "localizedDescription": "- The fountain at the park court now flows, the surf at Laguna Beach Resort washes up the beach and back, and palm leaves, grass, flowers and trees around the courts sway in the breeze, as in the original.\n- A hard smash that lands now throws up clods of earth, and in the rain the ball's bounces splash spray instead of raising a yellow ring and dust, as in the original.\n- Spectators react to points like the original: they let outs and other called points pass unless a game or set is won, all clap at the end of a set, and give your side a consolation reaction when the computer wins the match.\n- After every third replay, the cut-away after a point now turns to the other player even if they dove, and stays put only when the other player was hit by the ball, as in the original.\n- Characters with a faster ball now keep it fast after it bounces, instead of slowing to normal speed at the first bounce.\n- Several players' thighs now twist only part of the way with their legs, so their shorts and skirts no longer wring round in wide stances like the serve, as in the original.\n- Left-handed players' rackets are now drawn the right way round, so Carol's and Will's off hand curls over the bottom of the racket head instead of poking through the strings.\n- The bounce ring when the ball hits a player before it lands now stands up facing the ball instead of lying flat in mid-air.\n- The indoor court no longer leaves a pale smudge where the ball last bounced.\n- An emote still playing when the players walk back into place for the next serve now stops there, voice line included, instead of carrying on into the serve.\n- Split screen: each half's camera zooms out to keep a wide ball and where it will land in view, both players see the ball's outline, the sky and distant scenery (like the Earth on the training court) show properly in the bottom half, and far fences and buildings on custom courts no longer flicker in and out of view.\n- Characters now say one of several lines when picked on the character select, custom characters included; each pick cuts off the line before it, and the line stops once the match starts loading.\n- The character select remembers each controller's last pick only while the game stays open; starting the game afresh begins everyone on the Random card again.\n- Character select previews no longer appear small and then jump to size the first time a character is shown.\n- Emotes on the character select and lobby cards play exactly to their end, say the line that goes with each animation, take turns through all of a custom character's animations, and never play a voice line without its animation.\n- The pause screen's score panel shows each player's name in place of the 1P/COM tag and each character's name under their face; in doubles the board is taller so the names fit, and with any Offbeat rule on a tab in the board's own frame lists the rules in play.\n- Turning Key Hints off now also hides the \"Change camera\" hint at the start of a match.\n- Texture packs now reach the loading screen (its hints, court picture and title card) and the \"Start the Match!\" banner.\n- A game update downloading by itself now shows its progress at the top of the menus, like mod downloads.\n- Sound comes back by itself when the audio output goes away and returns (the sound server restarting, waking from sleep, a Bluetooth headset switched off and on), instead of staying silent until the game is restarted.\n- Custom characters now talk: they say the voice line that goes with each celebration (never one made for another), and their mouths move in time with what they say, falling back to opening the mouth when their face has no talking shapes; celebrations animated to their own line keep their original mouth.\n- Custom characters hold their racket better: left-handers grip it in their hand again, everyone twirls it about the handle in their hand, those without a racket of their own grip the handle in their fist, the off hand holds the throat in the side-on ready stance, rests on the rim of long-headed rackets instead of through the strings, eases on and off instead of snapping, and short-armed characters' off arm no longer snaps straight.\n- Custom characters' swinging hair, ponytails and earrings now move the way they do in their own game: they keep their shape, swing out on a quick move, no longer sag or bob in place, and no longer swing into hats, heads or bodies.\n- Custom characters' emotes can bring a seat along: it pops in under them as they sit down and stays until they stand back up.\n- The biggest custom characters can now be used in online matches; other players see them instead of a stand-in.\n- A custom character updated while the game is open no longer shows a blank face in the match's score panel and pause screen.\n- Custom courts can now have moving water: their sea, rivers and pools ripple and flow, and things under the water show beneath it instead of drawing on top."
+        },
+        {
+          "version": "1.3.8",
+          "date": "2026-10-26",
+          "downloadURL": "https://github.com/FIZL0/opentennis/releases/download/v1.3.8/opentennis-ios.ipa",
+          "size": 40115584,
+          "minOSVersion": "15.0",
+          "localizedDescription": "- The game remembers whether you picked the close camera or the normal one (phones and touch screens start on the close one), and every match opens with a flashing reminder of the button that switches it.\n- Online, the camera button now switches to the close camera behind your own player, as it does offline.\n- Close camera: a match opens on the normal camera and glides in once play starts, it no longer jumps after the change of ends, and in doubles it moves in on your team and widens to keep you both in view instead of showing empty ground.\n- Touch controls: the on-screen buttons are labelled (Topspin, Slice, Lob, Pause, the menu's actions), the unused □ button is hidden during a match, and in the browser button hints show PlayStation symbols to match.\n- Choose your player: a bigger character preview, the match settings on one row, emotes that play in full, smaller stat tiles with bigger labels, a 2×2 grid of players in tall windows, and no more row of game tabs above the faces.\n- Each controller and the keyboard remembers its last character, costume and hand, and opens the next character select on them, even after a restart.\n- Character select fixes: every player's tag shows when three or four point at the same character, picking for computer players no longer jumps to a new character, and pop-ups no longer get cut off in tall or small windows.\n- New Offbeat rule, Everyone's stats: every player gets the same grade, F through A, in Serve, Stroke, Volley, Impact and Footwork.\n- Mods can now take the stock roster's best stats, make their shots fly faster along the same path, and mark themselves as joke characters (their own category on the character select; Random never picks them).\n- Very tall modded characters' serves now land in the box, and modded characters no longer get the camera on the ground looking up at them after a point.\n- Heads, glasses and other parts no longer go missing in close-ups of celebrations, and name tags no longer show during the court intro.\n- On Windows and Linux the game now keeps its settings, imported disc and mods in its own folder next to the game, so it moves or backs up as one folder; your old mods and settings carry over."
+        },
+        {
+          "version": "1.3.7",
+          "date": "2026-10-23",
+          "downloadURL": "https://github.com/FIZL0/opentennis/releases/download/v1.3.7/opentennis-ios.ipa",
+          "size": 40074934,
+          "minOSVersion": "15.0",
+          "localizedDescription": "- Select now switches the camera in every local match with human players: humans on both sides get split screen (a side with two humans shares a closer view that keeps both in frame), and two humans teamed up against the computer get that closer view full screen.\n- New Settings → Display → Split Screen option: Vertical (halves side by side, the default) or Horizontal (stacked).\n- Split screen: the umpire's calls are centred on the whole screen, each half shows only its own team's score, and the end of the match (final call, celebration, results) plays full screen.\n- With the behind-the-player camera or split screen on, the change of ends glides into that camera instead of swinging to the normal view and jumping back.\n- The □ button (X on Xbox pads, Space on the keyboard) no longer starts your serve; in a match it does nothing, and Settings → Controls now calls it \"Menu: delete / swap\".\n- In a match with a keyboard player and a controller player, the keyboard's key hints stay on screen instead of vanishing whenever the controller is used.\n- On a phone or tablet started with the on-screen controls, they stay when a controller connects: you keep playing as player 1 and the controller joins as player 2.\n- On phones, at a fixed aspect ratio or with a safe-area margin: the fade out of a match covers the whole screen, the score panel's strips and the doubles team banners reach the screen's edge, and see-through HUD pieces no longer look too faint or too dark.\n- While a match is getting ready to start, the Start button says \"Starting…\" and Back cancels it.\n- A modded character's face in the score panel no longer comes up blank when you start the match right after picking them.\n- On the character select, when someone joins on the computer player you were picking for after choosing Random, you move on to the next computer player still on Random.\n- The website and the title screen show the game's version and build in a corner."
+        },
+        {
+          "version": "1.3.6",
+          "date": "2026-10-22",
+          "downloadURL": "https://github.com/FIZL0/opentennis/releases/download/v1.3.6/opentennis-ios.ipa",
+          "size": 40082118,
+          "minOSVersion": "15.0",
+          "localizedDescription": "- Split screen: each player keeps their own camera through the umpire's calls after a point or fault.\n- Modded characters always show their own face on the score panel, appearing as soon as it's ready.\n- Doubles: the A Team / B Team banners by the score panel are now sharp, in the same style as the menus.\n- Result board: a \"COM\" label no longer spills out of its player's plate.\n- Phones held upright keep the normal match camera; a one-time hint shows that Select switches to the singles camera behind your player.\n- iPhone: Download in the update prompt opens the release page in Safari instead of asking to restore Magnifier."
+        },
+        {
+          "version": "1.3.5",
+          "date": "2026-10-22",
+          "downloadURL": "https://github.com/FIZL0/opentennis/releases/download/v1.3.5/opentennis-ios.ipa",
+          "size": 39937443,
+          "minOSVersion": "15.0",
+          "localizedDescription": "- Split screen: with one human on each side on one device (singles, or doubles with one human per team), 1P's camera button (Select) splits the picture during play, side by side on a wide screen or stacked on an upright one. Each half shows the alternate camera behind its own player, close up, with controls, name tags, markers, pop-ups and effects all turned to face it. Press it again for the shared picture.\n- Upright phones with two players on one device: the bottom player now steers by what they see instead of running the wrong way.\n- The alternate camera now behaves as in the original: it backs away as the ball comes past, tilts up for high balls, follows the play smoothly and cuts to the close-ups after each point. The camera button only works during play, keyboard hints show its key, and every match starts on the normal camera.\n- After a serve, the racket comes straight down into the ready stance instead of hanging behind the player's back.\n- A player's emote voice stops when the point ends instead of talking over the reaction.\n- On the indoor court, a ball hitting a ball-boy cart's wheels bounces off where they actually are.\n- Sharper text everywhere: the score panel, pop-ups, 1P–4P/COM labels and doubles team plates are now drawn crisp in the game's own style, outlined letters no longer show specks in their holes, menu text too long for its space scrolls instead of squashing, and high-DPI screens (like the Steam Deck) get full-resolution text.\n- Settings: the Stretch aspect ratio is back, On/Off options switch with one press, tabs switch instantly, long pages scroll, Pause can be rebound, emotes are named by what they play, and VSync no longer freezes the game on Linux. Settings opened from the pause menu show again.\n- Fixed aspect ratios and phones: menu backgrounds, title and loading screens fill the whole screen, the bars beside a match glow softly with the court's colours, and the pause dimming and end-of-match fade cover everything.\n- Phones: menus fill the screen under the notch and home bar with controls kept clear of them, system bars hide while you play, and held upright the touch controls are full thumb size at the bottom.\n- Mods: Browse has a dropdown to show all, installed or not-yet-installed mods, works in small windows, and shows download progress on the card; Installed shows search match counts per tab.\n- Controllers screen: a controller moved onto 1P can use it straight away.\n- Characters with only one costume grey out the costume button.\n- Online: the \"Waiting for …\" message no longer flashes on short hiccups; joining late in character select keeps the character you're on; custom characters you don't have play as their base character in different colours; the download prompt shows even over Settings; and Rejoin in the browser works at any point in a match.\n- Much lower memory use, especially in the browser and on phones: menus start faster and lighter, menu text uses a fraction of the memory, and loading a match no longer risks the page reloading.\n- Web app: checks for a new version as soon as it opens and loads it straight away; browser extension errors no longer stop the game.\n- The first launch after an update no longer risks closing while it prepares graphics."
+        },
+        {
+          "version": "1.3.0",
+          "date": "2026-10-21",
+          "downloadURL": "https://github.com/FIZL0/opentennis/releases/download/v1.3.0/opentennis-ios.ipa",
+          "size": 38767540,
+          "minOSVersion": "15.0",
+          "localizedDescription": "- New Offbeat Rules for local matches: press Select (keyboard C) on the Ready to play? screen to mix in irregular bounces, slow motion, a rally that speeds up with every shot, a ghost ball that vanishes past the net, tiny or giant players, faster or slower players, and a sweet-spot mode where every hit is perfect.\n- Set Handicap is back: on the Ready to play? screen, give any player one or two leg weights (△ / L, ‹ ›, or tap their pill). Each weight slows their running for the whole match and shows on their calves. Works online too, set by the host.\n- In a one-player match, Select (keyboard C) switches to the original game's low camera behind your player, with a short glide; your player turns see-through when they block the ball, and the choice is remembered.\n- New Original shadow setting draws trees' and buildings' shadows soft, as on the PS2; Original Mode uses it.\n- Menus, chat and on-screen text use a new, cleaner font with a crisp, thick outline like the original.\n- Settings pages each have their own header colour, and switching tabs is a short, clean slide with no flashing or overlapping pages.\n- Settings → Controls is one scrolling table with controller buttons and keyboard keys side by side, bigger rows for phones, and a labelled Reset button that asks first.\n- New Safe Area setting (Settings → Display): on phones the picture fills the whole screen while menus and the score keep clear of notches and rounded corners; also handy for TVs that crop the edges. The Controller Vibration switch is gone.\n- Bigger menu sizes no longer cut menus off, and phones and tablets pick a comfortable size automatically.\n- The game can update itself in place on every platform, including Android, iPhone (SideStore, AltStore, TrollStore), Flatpak and Program Files installs. It asks the first time (Always, Yes, No, Never); Settings → Updates changes the answer.\n- Settings, controls, favourites, names and mods now live in your user folder (~/.local/share/hst, %APPDATA%\\hst or ~/Library/Application Support/hst) instead of beside the disc image; old files are moved over on first start.\n- Importing a disc image now checks it against known good copies; a bad rip or other version is refused with a fingerprint you can report.\n- A damaged or wrong disc image gives an error instead of crashing, including when a court's data can't be read.\n- iPhone and iPad: the game now turns to portrait as well as landscape and respects rotation lock.\n- The loading screen keeps its shape in tall and very wide windows, and starting a match goes straight from the player select into it without a flash.\n- With touch controls, the score sits just below the L1/R1 buttons instead of under them.\n- Player select: a readied player's pick is held in a solid ring while their grid dims, and the cursor skips characters whose outfits are all taken.\n- Switching a two-player local match to doubles puts the second player on your team.\n- The keyboard can now answer the \"use this controller for 1P?\" prompt, and the 2P join card no longer says \"to join\" twice.\n- Mod downloads and uploads show their progress at the top of every menu, and when they're done a Reload Mods button appears; picking Local or Online asks once more if you put it off.\n- Your Hugging Face sign-in for uploading mods is saved where only you can read it.\n- The Mods page's top tabs now count mods of every kind.\n- Online lobbies no longer ask you to download a custom character you already have in a different version, and refuse a player whose game disc differs from the host's straight away instead of drifting out of sync.\n- Custom characters' select pictures match how the game draws them now, and uploads send the current picture.\n- Custom characters with a faster swing only speed up ground strokes and volleys, no longer kick a leg up when running, and those with picture-swap faces blink naturally instead of shutting or flickering their eyes.\n- Computer players play more like the original: in doubles they shift and react the moment each shot is played; in singles they keep their plan through a rally, run to the net along their own aim and judge low balls by their own reach; they walk back into position after serving, and switch from serve or return to rally play at the original's moment.\n- Shots aim as in the original: flat-turned topspin serves, mistimed deep smashes, and well-timed cross-court lobs and curving slices.\n- Dives now need you to be running just before you press (computer partners too), and a dive cut short by the sideline, net or partner finishes its animation correctly.\n- A ball that comes to rest ends the point straight away and stays still, and a net-clipping serve that hits the receiver is a let only if it touched the net.\n- The indoor court's ball-boy carts turn their wheels and the ranch court's horses move as in the original.\n- After a point, the camera no longer gets stuck inside large set pieces beside custom courts."
+        },
+        {
+          "version": "1.2.6",
+          "date": "2026-10-20",
+          "downloadURL": "https://github.com/FIZL0/opentennis/releases/download/v1.2.6/opentennis-ios.ipa",
+          "size": 38526903,
+          "minOSVersion": "15.0",
+          "localizedDescription": "- Computer players follow the ball's predicted flight as on the PS2, including after a net cord.\n- Doubles: computer partners call out when they leave you the ball and step aside instead of crowding a swinging teammate.\n- Emotes: every one plays its voice line (doubles included), custom characters use all their lines, a new emote cuts off the last line, and moves made without a racket put it away.\n- You can emote right after a call (fault, net, point) until the players react.\n- Characters with swapped face textures show their expressions in rallies and celebrations.\n- The pre-match flyover no longer pops scenery or players in and out, and custom courts can have their own.\n- Hit words (\"conk\", \"bumps\", \"rattle\") no longer hide behind see-through scenery.\n- The instant replay's slow motion lands on the right point.\n- Players no longer flash back to their starting spots before the winners' ceremony.\n- Controllers screen: drag a player card with the mouse onto another seat to swap.\n- New Controller Vibration switch in Settings → Display.\n- Character select: switching teams after everyone has picked slides the cards across, and Random custom characters show their own face in the match.\n- Mods: an Update button for newer store versions and an Update all on the Mods page and main menu; the Updates view counts only mods with updates; Refresh, Download all and Upload sit at the top of the browser.\n- Custom character textures no longer show a seam down the middle of the face.\n- The browser version starts faster with many mods installed, and a match no longer pauses at Start after a Random pick."
+        },
+        {
+          "version": "1.2.5",
+          "date": "2026-10-20",
+          "downloadURL": "https://github.com/FIZL0/opentennis/releases/download/v1.2.5/opentennis-ios.ipa",
+          "size": 38500418,
+          "minOSVersion": "15.0",
+          "localizedDescription": "- The start screen and the browser page tell you when a newer version is out.\n- The start screen shows your controller's confirm button (or Enter), and Back / Esc there asks whether to quit.\n- A damaged disc image or broken file is refused instead of crashing the game.\n- New Markers setting: turn off the red and yellow shot markers (online, the host's choice applies).\n- The scoreboard no longer shows an old face right after picking a character.\n- Doubles: when the ball hits a player as a teammate swings, whichever happened first counts.\n- A player who loses the point mid-swing walks off facing forward instead of sliding sideways.\n- Character select: picking for a computer player keeps its character across singles / doubles, and its emotes, poses and button hints show on its card.\n- Character select: the rosters no longer jump under the court and umpire options when a match starts.\n- Online lobbies: Back steps back one thing at a time (your pick, then your seat, then the lobby).\n- A controller that missed or declined the \"use it for 1P?\" prompt asks again on its next press.\n- Celebrations and reactions vary more from point to point, play smoothly, and no longer clip the racket or flip hair."
+        },
+        {
+          "version": "1.2.2",
+          "date": "2026-10-19",
+          "downloadURL": "https://github.com/FIZL0/opentennis/releases/download/v1.2.2/opentennis-ios.ipa",
+          "size": 38426434,
+          "minOSVersion": "15.0",
+          "localizedDescription": "- Character select: smaller player cards, so many more faces fit on screen (25 per player with four players); online lobby cards match.\n- Character select: clearer grade labels (Serv, Strk, Vol, Imp, Foot); hover or tap a tile for its full name.\n- Character select: a player who has picked can choose the computer players straight away; computer cards show their level again.\n- Character select: name entry no longer loses its letters and buttons with four players typing; the \"each browses on their own\" note is gone.\n- Store mod characters get their face icons straight away, framed like the disc characters' instead of zoomed past the chin.\n- Resolution can go above 100 % (125, 150, 200 %) for smoother edges.\n- Steam Deck preset now uses High quality with full shadows.\n- Sharper menu text on small screens and phones; Auto menu size follows the screen's scaling.\n- The button to move on to the stats page after a match responds as soon as its prompt appears.\n- The score board chimes again in a tiebreak.\n- In doubles, computer players line up smashes from each character's own reach.\n- Objects on modded courts no longer block the camera or pop in and out."
+        },
+        {
+          "version": "1.2.1",
+          "date": "2026-10-17",
+          "downloadURL": "https://github.com/FIZL0/opentennis/releases/download/v1.2.1/opentennis-ios.ipa",
+          "size": 38358101,
+          "minOSVersion": "15.0",
+          "localizedDescription": "- New lobby: local and online play now share one player select. The court, umpire and match settings sit under the roster, and players join, leave and ready up on the same screen.\n- Online, a second pad on the same machine can join the lobby's open seats, and each player's card shows what its buttons do (Leave, Remove, Kick).\n- Player 1 can leave their seat; the others keep theirs and the next one to join takes over as player 1.\n- The character grid moves like a grid: down skips short rows, left and right stop at the row's ends.\n- Name picker: a Caps key and a Remove hint; a player who leaves frees their name, and names show on the pre-serve panel and bigger on the score.\n- The keyboard's Esc backs out of the player select even when it isn't playing (handy when a controller is unplugged).\n- In the court and umpire pickers the mouse wheel scrolls along the row, and hovering a row picks it.\n- Computer players now dive for balls just out of reach.\n- Mod characters no longer leave stray footprints or dust after a point.\n- Phones and laptops check for updates when you come back to the game; iPhone and Android show how to install them.\n- Mods screen: the cursor starts on the first mod, and up goes to the mod-type tabs.\n- Mod store pictures no longer flicker, and ones you've seen load instantly.\n- Roster pictures no longer show zoomed in while loading.\n- Online lobbies: whoever presses a button first joins as player 1, and you can copy the lobby link while connecting.\n- Lobby cards: no more X button (no accidental kicks), and the cursor stays put after picking a computer's character.\n- Player select shows which button renames you."
+        },
+        {
+          "version": "1.1.0",
+          "date": "2026-10-17",
+          "downloadURL": "https://github.com/FIZL0/opentennis/releases/download/v1.1.0/opentennis-ios.ipa",
+          "size": 38362149,
+          "minOSVersion": "15.0",
+          "localizedDescription": "- **Online lobby is one screen**: pick your character right in the lobby, with the court, rules, Leave and Start underneath. Guests get a Swap team button, and players on Random show as Random to everyone.\n- **Back to the lobby after a match**: everyone returns to the same lobby with their seats and characters, ready for another match.\n- **Rejoin after a crash or reload**: start the game again and you're put back in your old seat; the others wait up to two minutes. When a player drops out, you can let a bot take over, go back to the lobby or leave without sitting through the wait.\n- **Mods online**: mods download from the mod store when they're published there (faster), and everyone sees who is still downloading and how far along they are. Matches no longer go out of sync when someone couldn't download a mod's looks.\n- **Online fixes**: no more \"can't join\" flash when joining, no more \"not enough open seats\" when rejoining a lobby you left, hosts no longer get stuck on \"Connecting to the relay\", no crash on the \"download this mod?\" question, and lobbies no longer crawl on phones with a large custom character.\n- **Controllers screen**: every player's character card, a badge with each controller's number, and pressing any button flashes and rumbles that controller's card. Pick up a controller with ✕, move it, put it down; the pause menu asks whether to keep or undo the change. Online, you can swap controllers between your own players.\n- **Controller takeover**: picking up a controller while 1P is on the keyboard asks whether it should be player 1. After swapping controllers in a match, the new player 1 also runs the menus afterwards.\n- **Your buttons, not PlayStation's**: button hints show your own controller's buttons or keyboard keys, and the leftover PlayStation prompts on the results screen and court intro are gone.\n- **Player names** look like the game's 1P–4P tags over your player, on your card and on the score screens, up to 6 characters.\n- **Settings**: open them from the character select and the online lobby (O / R3) without losing your place. Lists of three or more choices are dropdowns. In the browser, Renderer shows what's actually running (e.g. \"Auto (WebGPU, Hardware)\").\n- **Mod characters**: feet stand flat on the court through every move, no more bobbing when they run, and they cheer or groan in their own voice at the trophy ceremony. Their models load in the background so matches start smoothly.\n- **Mod faces and voices** (update the mods from the store): Out of Bounds, Fore! and Open Tee 2 characters now smile, wink and make surprised, sad and angry faces that used to stay blank. Get a Grip, Out of Bounds and Open Tee 2 characters cry out when the ball hits them, and Fore! characters' voice lines now fit the moment.\n- **Doubles**: players' faces change during team celebrations and commiserations, as in the original.\n- **Curve serves**: the wind swirl now trails along the ball's path, as in the original.\n- **Phones**: big texture packs are scaled down to fit in memory (no more mid-match reloads), sharp screens use far less graphics memory, online matches load faster, and the chat button brings up the keyboard in a match.\n- **iPhone**: the app can host and join online lobbies, and a freeze just after the first point is fixed. In Safari, one swipe up hides the bars (or add the game to your Home Screen), and new versions arrive even when Safari stops the download.\n- **Android browsers** fall back to safer graphics instead of stopping with a \"device lost\" error.\n- **Chat** is smaller; the controllers' preset phrases are gone (type with Enter or the Chat button).\n- **Smaller things**: holding an emote plays it once, the mouse pointer comes back when you move the mouse, a player leaving the select no longer turns doubles into singles, Online suggests updating when a newer version is out, music and ambience start at half volume on a fresh install, updated mods show as Installed right away, and the website's Pick your ISO button opens the picker at once."
+        },
+        {
+          "version": "1.0.0",
+          "date": "2026-10-17",
+          "downloadURL": "https://github.com/FIZL0/opentennis/releases/download/v1.0.0/opentennis-ios.ipa",
+          "size": 38156103,
+          "minOSVersion": "15.0",
+          "localizedDescription": "The first full release.\n\n- **The whole game**: singles and doubles, every court, character and costume from the disc, with the original's ball physics, shots, timing, rules and AI ported and checked frame by frame against the real game.\n- **Any screen**: any resolution and aspect ratio, widescreen HUD and menus, sharper rendering, graphics presets that hold 60 fps.\n- **Up to 4 players** on one machine: controllers, keyboard, or on-screen touch controls on phones and tablets.\n- **Online play**: host or join with a short code; desktop, phone and browser players meet in the same lobbies.\n- **Mods**: characters, courts, umpires and texture packs, installed from the in-game mod store or from a zip.\n- **Everywhere**: Windows, Linux / Steam Deck, Android, iPhone / iPad, and the browser at [opentennis.dev](https://opentennis.dev/) (works offline once loaded).\n- **Updates itself**: desktop builds offer new versions from the main menu, checked against the signed `SHA256SUMS`."
+        }
+      ]
+    },
+    {
+      "name": "Party Board",
+      "bundleIdentifier": "com.mariopartyrd.partyboard",
+      "developerName": "FIZL0",
+      "subtitle": "Mario Party 4 (GameCube) with online play",
+      "localizedDescription": "A PC/mobile port of the Mario Party 4 decompilation, with online play. Plays from your own disc image (USA, GMPE01): put it in Files → On My iPhone → Party Board.",
+      "iconURL": "https://raw.githubusercontent.com/FIZL0/partyboard/main/res/icon.png",
+      "tintColor": "#e60012",
+      "category": "games",
+      "version": "1.0.0",
+      "versionDate": "2026-11-18",
+      "downloadURL": "https://github.com/FIZL0/partyboard/releases/download/v1.0.0/partyboard-ios.ipa",
+      "size": 28749618,
+      "versions": [
+        {
+          "version": "1.0.0",
+          "date": "2026-11-18",
+          "downloadURL": "https://github.com/FIZL0/partyboard/releases/download/v1.0.0/partyboard-ios.ipa",
+          "size": 28749618,
+          "minOSVersion": "15.0",
+          "localizedDescription": "- iPhone/iPad: AltStore, SideStore and Feather now show every Party Board version, so you can install an older one if a new release gives you trouble\n- Same game as 0.1.8: online play (codes, LAN lobbies, browser and desktop together), continuing online matches, controller button art, iPhone, Windows, Linux and browser builds"
+        },
+        {
+          "version": "0.1.8",
+          "date": "2026-10-30",
+          "downloadURL": "https://github.com/FIZL0/partyboard/releases/download/v0.1.8/partyboard-ios.ipa",
+          "size": 28749543,
+          "minOSVersion": "15.0",
+          "localizedDescription": "- Browser: the game runs in Safari on iPhone and iPad again (it stopped at boot with \"encoder state is not valid\")\n- iPhone/iPad: \"Tap screen to resume controller\" now only shows after a screenshot, not after the app switcher or Control Center (the controller keeps working there)"
+        },
+        {
+          "version": "0.1.7",
+          "date": "2026-10-30",
+          "downloadURL": "https://github.com/FIZL0/partyboard/releases/download/v0.1.7/partyboard-ios.ipa",
+          "size": 28749768,
+          "minOSVersion": "15.0",
+          "localizedDescription": "- iPhone/iPad: fixes 0.1.6's IPA, which said it was version 0.1.5 and wouldn't sign in Feather or FlekStore\n- iPhone/iPad: after taking a screenshot, the game shows \"Tap screen to resume controller\" (iOS stops sending controller input until the screen is tapped)\n- Browser: when the graphics fail (seen in Safari on iPhone), the error now names the failing render pass and its real cause"
+        },
+        {
+          "version": "0.1.6",
+          "date": "2026-10-30",
+          "downloadURL": "https://github.com/FIZL0/partyboard/releases/download/v0.1.6/partyboard-ios.ipa",
+          "size": 28752641,
+          "minOSVersion": "15.0",
+          "localizedDescription": "- iPhone/iPad: after taking a screenshot, the game now shows \"Tap screen to resume controller\" (iOS stops sending controller input until the screen is tapped)"
+        },
+        {
+          "version": "0.1.5",
+          "date": "2026-10-30",
+          "downloadURL": "https://github.com/FIZL0/partyboard/releases/download/v0.1.5/partyboard-ios.ipa",
+          "size": 28749447,
+          "minOSVersion": "15.0",
+          "localizedDescription": "- Online: when continuing a match, players who join (LAN, code or browser) can take over the computer's seats, and a seat given to the computer after a drop can be taken mid-match\n- Button pictures inside minigames, the instruction screens and menus now show your controller's buttons (Xbox, PlayStation, Switch, keyboard, touch) instead of the GameCube's\n- Browser: after a crash the page shows the last log lines with a Copy button"
+        },
+        {
+          "version": "0.1.4",
+          "date": "2026-10-29",
+          "downloadURL": "https://github.com/FIZL0/partyboard/releases/download/v0.1.4/partyboard-ios.ipa",
+          "size": 28724227,
+          "minOSVersion": "15.0",
+          "localizedDescription": "- Online: the host can start the match before everyone is ready (it asks once)\n- iPhone: the picture reaches under the home bar and status bar; only the Dynamic Island's side is kept clear\n- Menus: moving through them with a controller no longer flickers"
+        },
+        {
+          "version": "0.1.3",
+          "date": "2026-10-29",
+          "downloadURL": "https://github.com/FIZL0/partyboard/releases/download/v0.1.3/partyboard-ios.ipa",
+          "size": 28717982,
+          "minOSVersion": "15.0",
+          "localizedDescription": "- iPhone: no disc picker. Put your Mario Party 4 (USA) disc image in Files → On My iPhone → Party Board; the game finds it at start, and picks it up while the home screen is open"
+        },
+        {
+          "version": "0.1.2",
+          "date": "2026-10-29",
+          "downloadURL": "https://github.com/FIZL0/partyboard/releases/download/v0.1.2/partyboard-ios.ipa",
+          "size": 28714000,
+          "minOSVersion": "15.0",
+          "localizedDescription": "- Home screen on phones: the background fills the screen, the buttons are full width again, and Continue is one compact row that never runs off the top\n- Touch: taps on menus and the on-screen pad land where they're drawn (they were offset by the safe area)\n- The version no longer reads \"-dirty\""
+        },
+        {
+          "version": "0.1.1",
+          "date": "2026-10-29",
+          "downloadURL": "https://github.com/FIZL0/partyboard/releases/download/v0.1.1/partyboard-ios.ipa",
+          "size": 28713485,
+          "minOSVersion": "15.0",
+          "localizedDescription": "- New home screen: background art, the card-select music, works by touch, sized for phones\n- Online goes straight to the lobby, without the boot logos and title\n- Browser: join with one code (no answer to send back), and lobbies on your home network show in the LAN tab; the desktop's LAN tab lists browser lobbies too\n- Browser: reads only the parts of the disc it needs (iPhone Safari ran out of memory before)\n- Controllers connected after launch work (iOS too)\n- Lottery scratch ticket: the scratched-off area now shows\n- Linux and Windows downloads on the release"
+        },
+        {
+          "version": "0.1.0",
+          "date": "2026-10-28",
+          "downloadURL": "https://github.com/FIZL0/partyboard/releases/download/v0.1.0/partyboard-ios.ipa",
+          "size": 28657565,
+          "minOSVersion": "15.0",
+          "localizedDescription": "- First release of the fork: online play (lockstep, rejoin, resync, LAN and internet lobbies, desktop + browser in one match)\n- Audio (MusyX), with Settings > Audio master volume\n- Party Board menu: Continue an in-progress party; menu bar Quit to Main Menu\n- Fast Menus, Safe Area setting, per-turn autosave without the popup\n- iOS: silent switch doesn't mute the game; LAN lobbies through Bonjour"
+        }
+      ]
+    }
+  ],
+  "news": []
+}
