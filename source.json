@@ -321,11 +321,19 @@
       "iconURL": "https://opentennis.dev/icon-180.png",
       "tintColor": "#2fae4a",
       "category": "games",
-      "version": "2.0.0",
+      "version": "2.0.1",
       "versionDate": "2026-12-05",
-      "downloadURL": "https://github.com/FIZL0/opentennis/releases/download/v2.0.0/opentennis-ios.ipa",
-      "size": 45717277,
+      "downloadURL": "https://github.com/FIZL0/opentennis/releases/download/v2.0.1/opentennis-ios.ipa",
+      "size": 45707412,
       "versions": [
+        {
+          "version": "2.0.1",
+          "date": "2026-12-05",
+          "downloadURL": "https://github.com/FIZL0/opentennis/releases/download/v2.0.1/opentennis-ios.ipa",
+          "size": 45707412,
+          "minOSVersion": "15.0",
+          "localizedDescription": "- Online lobbies stay open when you back out (no more Keep open question), and any online tile takes you back to yours. This works for Match, Tournament, Challenge, Gauntlet and Daily lobbies.\n- Resuming a saved online match opens its lobby with the saved players. Your controller takes 1P back with X, and the match picks up at the saved score.\n- Continue always opens your list of saved matches, even when there is only one.\n- Online Tournament from the Clubhouse asks Singles or Doubles just once.\n- Character select: a computer player's card shows the character your cursor is on while you pick for it.\n- Character select: the controller's Start hint now says Rename, so it no longer looks like it starts the match.\n- Clubhouse: the controller can reach tiles that span both columns, and Back from Continue zooms back into its tile."
+        },
         {
           "version": "2.0.0",
           "date": "2026-12-05",
