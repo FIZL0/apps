@@ -3,7 +3,7 @@ on:
   push: { branches: [main] }
   schedule: [{ cron: '17 * * * *' }]  # ponytail: hourly poll; apps' release scripts also kick it with `gh workflow run`
   workflow_dispatch:
-permissions: { contents: read, pages: write, id-token: write }
+permissions: { contents: write, actions: write, pages: write, id-token: write }
 concurrency: { group: pages, cancel-in-progress: false }
 jobs:
   deploy:
@@ -12,8 +12,24 @@ jobs:
     steps:
       - uses: actions/checkout@v4
       - run: ./build.sh _site
-      - uses: actions/upload-pages-artifact@v3
-      - uses: actions/deploy-pages@v4
+      # Pages keeps serving the old site when a deploy comes from the same commit as the last one, so a new
+      # source.json gets committed first and a fresh run (on that commit) deploys it. A GITHUB_TOKEN push starts no
+      # run, a dispatch does; the fresh run finds nothing changed and deploys.
+      - id: changed
+        env: { GH_TOKEN: '${{ github.token }}' }
+        run: |
+          cmp -s _site/source.json source.json && exit 0
+          cp _site/source.json source.json
+          git add source.json
+          git -c user.name=github-actions -c user.email=41898282+github-actions[bot]@users.noreply.github.com \
+            commit -qm "source.json: $(jq -r '[.apps[] | "\(.name) \(.version)"] | join(", ")' source.json)" source.json
+          git push -q
+          gh workflow run source.yml --ref main
+          echo yes=1 >>"$GITHUB_OUTPUT"
+      - if: steps.changed.outputs.yes == ''
+        uses: actions/upload-pages-artifact@v3
+      - if: steps.changed.outputs.yes == ''
+        uses: actions/deploy-pages@v4
         id: deploy
         continue-on-error: true
       # GitHub sometimes can't see the artifact it just uploaded ("No artifacts named github-pages"): wait, try again
