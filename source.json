@@ -337,11 +337,19 @@
       "iconURL": "https://opentennis.dev/icon-180.png",
       "tintColor": "#2fae4a",
       "category": "games",
-      "version": "2.0.1",
-      "versionDate": "2026-12-05",
-      "downloadURL": "https://github.com/FIZL0/opentennis/releases/download/v2.0.1/opentennis-ios.ipa",
-      "size": 45707412,
+      "version": "2.1.0",
+      "versionDate": "2026-12-06",
+      "downloadURL": "https://github.com/FIZL0/opentennis/releases/download/v2.1.0/opentennis-ios.ipa",
+      "size": 45786173,
       "versions": [
+        {
+          "version": "2.1.0",
+          "date": "2026-12-06",
+          "downloadURL": "https://github.com/FIZL0/opentennis/releases/download/v2.1.0/opentennis-ios.ipa",
+          "size": 45786173,
+          "minOSVersion": "15.0",
+          "localizedDescription": "- Daily challenge: win every tier and a celebration plays, with a trophy, confetti and your results.\n- Daily leaderboard: medals for the top three, character faces, tier bars, your place, the player count and the time until it resets.\n- Daily challenge asks for your name before your run goes on the leaderboard. Start on the Daily page changes it.\n- Home shows your name on a chip next to Settings. It opens a Profile pop-up where you change your name or open the online settings.\n- Tournament player select works like a normal match's: move your card, pick a computer player's character, and switch who plays each entrant per match.\n- With Online on, Challenge, Gauntlet and Daily open their own page first. The lobby opens when you go on to pick players.\n- Online lobby: one Mode menu shows every mode at once, and L3 (M on a keyboard) opens it. On phones and small windows the room code, top bar and Start button no longer sit under the touch controls.\n- Online matches use less CPU, keep to your frame limit, and say once when the relay can't be reached, then keep trying quietly. On iPhone the game reconnects when you come back to it.\n- Find a lobby works while your own lobby is kept open.\n- Between points the court view dissolves into the player close-up and back.\n- Pause menu Controllers: switching a player to or from the computer takes effect as soon as the match resumes.\n- Fixes: cup matches end on Next Match, not Rematch; the umpire's chair no longer vanishes in close-ups; a lob after a fault no longer whistles into the next serve; Sakuragaoka's soccer ball casts one shadow; the Love Tennis Training Court has no light-blue bars; big mod packs install without freezing on slow disks; character cards show the grades a Daily opponent really plays at; emotes no longer cut each other off.\n- Online chat is removed. Nothing in the menus used it.\n- Cleaner trophy icon on the Challenge, Gauntlet and tournament screens."
+        },
         {
           "version": "2.0.1",
           "date": "2026-12-05",
