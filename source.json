@@ -345,11 +345,19 @@
       "iconURL": "https://opentennis.dev/icon-180.png",
       "tintColor": "#2fae4a",
       "category": "games",
-      "version": "2.2.0",
+      "version": "2.3.0",
       "versionDate": "2026-12-07",
-      "downloadURL": "https://github.com/FIZL0/opentennis/releases/download/v2.2.0/opentennis-ios.ipa",
-      "size": 45813152,
+      "downloadURL": "https://github.com/FIZL0/opentennis/releases/download/v2.3.0/opentennis-ios.ipa",
+      "size": 45889397,
       "versions": [
+        {
+          "version": "2.3.0",
+          "date": "2026-12-07",
+          "downloadURL": "https://github.com/FIZL0/opentennis/releases/download/v2.3.0/opentennis-ios.ipa",
+          "size": 45889397,
+          "minOSVersion": "15.0",
+          "localizedDescription": "- Handicap: each player now has five grades (Serve, Stroke, Volley, Impact, Footwork) and a sweet-spot assist. Press triangle on a player's card to open the handicap sheet; the card shows what changed and who set it, and the stats screen marks handicapped players.\n- In-match pop-ups (Game, Set, Match Point, Ace calls, serve speed and more), Start the Match!, the result rows and the score digits use the game's own lettering.\n- Player cards: names sit on a ribbon along the card, stats line up, and the face rings show whole heads. The stats screen has a shorter header with the face rings lined up on both sides.\n- Daily challenges roll over at midnight US Eastern time.\n- Everyone's stats offers S after A, with every player at S in all five categories.\n- Online lobby: it keeps one size however full the room is, scrolls when there's too little room, and in Find a lobby a few lobby cards grow to fill the page, with the lobby bar and Join above the bottom line.\n- Menu Size Auto follows the window smoothly as you resize it, and menus show at 80% on a 4K fullscreen desktop.\n- Main menu: Enter picks the highlighted tile, N or a controller's Start opens Settings. Mode pages say Local instead of Just me, and Controllers has the same blue title band as the other menus.\n- Fixes: no old court picture when fading back from the player close-up, no faint stripes in white menu lettering, the ball's outline ring shows in front of water on custom courts, and no more crash at the main menu on Mali-G57 Android phones."
+        },
         {
           "version": "2.2.0",
           "date": "2026-12-07",
