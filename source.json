@@ -15,18 +15,26 @@
       "iconURL": "https://openmx.dev/icon-1024.png",
       "tintColor": "#8e0f17",
       "category": "games",
-      "version": "0.25.0",
-      "versionDate": "2026-12-06",
-      "downloadURL": "https://github.com/FIZL0/openmx/releases/download/v0.25.0/openmx-ios.ipa",
-      "size": 14544444,
+      "version": "0.26.0",
+      "versionDate": "2026-12-07",
+      "downloadURL": "https://github.com/FIZL0/openmx/releases/download/v0.26.0/openmx-ios.ipa",
+      "size": 14645490,
       "versions": [
         {
-          "date": "2026-12-06",
-          "version": "0.25.0",
-          "downloadURL": "https://github.com/FIZL0/openmx/releases/download/v0.25.0/openmx-ios.ipa",
-          "size": 14544444,
+          "date": "2026-12-07",
+          "version": "0.26.0",
+          "downloadURL": "https://github.com/FIZL0/openmx/releases/download/v0.26.0/openmx-ios.ipa",
+          "size": 14645490,
           "minOSVersion": "15.0",
-          "localizedDescription": "- MX vs. ATV's monster truck and baja now seat their driver where MX vs. ATV does: lower in the seat, hands on the wheel. The buggy's driver sits there too, in MX Unleashed's buggy pose.\n- MX vs. ATV's sandrail driver now sits in the seat with hands on the wheel, as MX vs. ATV does. The buggy, baja and monster truck drivers play MX vs. ATV's own steering poses. This needs the MX vs. ATV car pack built again; an older pack keeps the old poses.\n- MX Unleashed's monster truck driver now sits where the original seats them: about a foot lower in the cab.\n- MX vs. ATV's cars: the driver now turns the wheel and leans as you steer, as in MX vs. ATV. Before, the driver held the wheel straight.\n- Desktop controllers now work through Steam Input, including the Steam Controller. A controller that Steam already manages no longer counts twice (Windows, Mac, Linux).\n- Started from Steam on Linux under Wayland, the game opens in XWayland mode so Steam applies the game's controller layout. To keep native Wayland, set OPENMX_WAYLAND=1.\n- Sound that cut out until a restart now comes back on its own after a device change, a stall or a stream error.\n- Races now show \"Wrong Way!\" and \"Off Track\" warnings on the HUD, as the original does.\n- Supercross crowds use their own textures and animate as in the original, at the original's brightness. A stray see-through green box near the sx24 finish tower is gone.\n- Races show the race map in the radar's place. Free ride keeps its own map.\n- With the \"MX vs. ATV\" trick setting, 360 backflips and 360 front flips work again: both turn together.\n- A poof (put-back) or a session-marker teleport now cancels the trick in progress, so its points are not banked.\n- Touch controls: the session-marker d-pad works in every car, as it does on the bike. It moved to the top left, above the stick.\n- Phone: the Phone graphics preset keeps sharp ground textures again. They had gone blurry in MX World.\n- MX World's flatbed trucks are drawn where you hit them, so no invisible obstacles sit on the road behind them."
+          "localizedDescription": "- The supercross dirt is now as bright as on the PS2; it was drawn about a quarter too dark.\n- The supercross crowds no longer sparkle: the picture now has the PS2's soft display look, as the original does.\n- Supercross stands fade into the fog as on the PS2, and their see-through cut-outs have soft edges.\n- In a race, ride off the track and a 5-second countdown and an arrow back appear; stay off and you are put back at the last gate you crossed.\n- AI riders in a race are put back on the track too after 5 seconds off it.\n- Session markers now work for the quad, the MX vs. ATV cars and the Kiowa helicopter, each with its own set and ghosts. With markers on, the Kiowa's d-pad works the markers and the stick flies it.\n- Markers for a car in an online game now agree on every player's screen.\n- The golf cart's driver now sits and sways in the cart like a real rider.\n- Parked cars sit on their tires and react to bumps as in the original, even while asleep.\n- Rumble stops on every controller when a ride ends.\n- On the web page, the touch pad buzzes lightly on a press and at the stick's full tilt (off with the Vibration setting).\n- On the touch pad, the marker menu, camera messages and the join cue no longer sit under the face buttons.\n- Holding a diagonal with only R1 now steers as usual; the corner still does flips and 360s."
+        },
+        {
+          "date": "2026-12-06",
+          "downloadURL": "https://github.com/FIZL0/openmx/releases/download/v0.25.0/openmx-ios.ipa",
+          "localizedDescription": "- MX vs. ATV's monster truck and baja now seat their driver where MX vs. ATV does: lower in the seat, hands on the wheel. The buggy's driver sits there too, in MX Unleashed's buggy pose.\n- MX vs. ATV's sandrail driver now sits in the seat with hands on the wheel, as MX vs. ATV does. The buggy, baja and monster truck drivers play MX vs. ATV's own steering poses. This needs the MX vs. ATV car pack built again; an older pack keeps the old poses.\n- MX Unleashed's monster truck driver now sits where the original seats them: about a foot lower in the cab.\n- MX vs. ATV's cars: the driver now turns the wheel and leans as you steer, as in MX vs. ATV. Before, the driver held the wheel straight.\n- Desktop controllers now work through Steam Input, including the Steam Controller. A controller that Steam already manages no longer counts twice (Windows, Mac, Linux).\n- Started from Steam on Linux under Wayland, the game opens in XWayland mode so Steam applies the game's controller layout. To keep native Wayland, set OPENMX_WAYLAND=1.\n- Sound that cut out until a restart now comes back on its own after a device change, a stall or a stream error.\n- Races now show \"Wrong Way!\" and \"Off Track\" warnings on the HUD, as the original does.\n- Supercross crowds use their own textures and animate as in the original, at the original's brightness. A stray see-through green box near the sx24 finish tower is gone.\n- Races show the race map in the radar's place. Free ride keeps its own map.\n- With the \"MX vs. ATV\" trick setting, 360 backflips and 360 front flips work again: both turn together.\n- A poof (put-back) or a session-marker teleport now cancels the trick in progress, so its points are not banked.\n- Touch controls: the session-marker d-pad works in every car, as it does on the bike. It moved to the top left, above the stick.\n- Phone: the Phone graphics preset keeps sharp ground textures again. They had gone blurry in MX World.\n- MX World's flatbed trucks are drawn where you hit them, so no invisible obstacles sit on the road behind them.",
+          "minOSVersion": "15.0",
+          "size": 14544444,
+          "version": "0.25.0"
         },
         {
           "date": "2026-12-05",
