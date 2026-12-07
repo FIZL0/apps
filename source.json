@@ -345,11 +345,19 @@
       "iconURL": "https://opentennis.dev/icon-180.png",
       "tintColor": "#2fae4a",
       "category": "games",
-      "version": "2.1.0",
-      "versionDate": "2026-12-06",
-      "downloadURL": "https://github.com/FIZL0/opentennis/releases/download/v2.1.0/opentennis-ios.ipa",
-      "size": 45786173,
+      "version": "2.2.0",
+      "versionDate": "2026-12-07",
+      "downloadURL": "https://github.com/FIZL0/opentennis/releases/download/v2.2.0/opentennis-ios.ipa",
+      "size": 45813152,
       "versions": [
+        {
+          "version": "2.2.0",
+          "date": "2026-12-07",
+          "downloadURL": "https://github.com/FIZL0/opentennis/releases/download/v2.2.0/opentennis-ios.ipa",
+          "size": 45813152,
+          "minOSVersion": "15.0",
+          "localizedDescription": "- Gauntlet: past King the computer players keep getting stronger step by step, up to Superstar with all S grades, on every machine and in team-up runs too. The Ladder card shows how strong they are.\n- Gauntlet and Daily challenge matches always play with shot markers off, and their match conditions say so.\n- Daily challenge keeps the character, costume and hand you picked for the first tier for the whole run, so later tiers start straight away.\n- Daily challenge and Gauntlet doubles: computer teams never pair two baseliners or two net players.\n- Between points the close-up holds still while the next point is set up, and the score panel's player labels fade in with the court instead of popping up over the close-up.\n- Save Bug Report saves a fresh report on every press, shows how many you've saved, and opens its folder only the first time.\n- A click that opens another window no longer leaves your next click in the menus doing nothing.\n- Two Quickplay lobbies that find each other now always join the right one."
+        },
         {
           "version": "2.1.0",
           "date": "2026-12-06",
