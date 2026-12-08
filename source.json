@@ -15,18 +15,26 @@
       "iconURL": "https://openmx.dev/icon-1024.png",
       "tintColor": "#8e0f17",
       "category": "games",
-      "version": "0.26.0",
-      "versionDate": "2026-12-07",
-      "downloadURL": "https://github.com/FIZL0/openmx/releases/download/v0.26.0/openmx-ios.ipa",
-      "size": 14645490,
+      "version": "0.27.0",
+      "versionDate": "2026-12-08",
+      "downloadURL": "https://github.com/FIZL0/openmx/releases/download/v0.27.0/openmx-ios.ipa",
+      "size": 14658344,
       "versions": [
         {
-          "date": "2026-12-07",
-          "version": "0.26.0",
-          "downloadURL": "https://github.com/FIZL0/openmx/releases/download/v0.26.0/openmx-ios.ipa",
-          "size": 14645490,
+          "date": "2026-12-08",
+          "version": "0.27.0",
+          "downloadURL": "https://github.com/FIZL0/openmx/releases/download/v0.27.0/openmx-ios.ipa",
+          "size": 14658344,
           "minOSVersion": "15.0",
-          "localizedDescription": "- The supercross dirt is now as bright as on the PS2; it was drawn about a quarter too dark.\n- The supercross crowds no longer sparkle: the picture now has the PS2's soft display look, as the original does.\n- Supercross stands fade into the fog as on the PS2, and their see-through cut-outs have soft edges.\n- In a race, ride off the track and a 5-second countdown and an arrow back appear; stay off and you are put back at the last gate you crossed.\n- AI riders in a race are put back on the track too after 5 seconds off it.\n- Session markers now work for the quad, the MX vs. ATV cars and the Kiowa helicopter, each with its own set and ghosts. With markers on, the Kiowa's d-pad works the markers and the stick flies it.\n- Markers for a car in an online game now agree on every player's screen.\n- The golf cart's driver now sits and sways in the cart like a real rider.\n- Parked cars sit on their tires and react to bumps as in the original, even while asleep.\n- Rumble stops on every controller when a ride ends.\n- On the web page, the touch pad buzzes lightly on a press and at the stick's full tilt (off with the Vibration setting).\n- On the touch pad, the marker menu, camera messages and the join cue no longer sit under the face buttons.\n- Holding a diagonal with only R1 now steers as usual; the corner still does flips and 360s."
+          "localizedDescription": "- Ground textures look as sharp at a distance as on the PS2: models now use the disc's own smaller texture levels, picked by distance as the PS2 does.\n- The ground on the nationals tracks is now as bright as on the PS2, and the software renderer draws stadium and nationals dirt as the GPU does.\n- The supercross seat rows now match the original's brightness.\n- The dirt bike's rear tire spray now comes from behind the tire when riding straight, not off to one side.\n- Parked cars now knock over and wake props they drive into, in a car's or a plane's world and in split screen, as in the original.\n- Sleeping parked cars still settle on their tires when another car or two planes are in the world.\n- In split screen, cars handle as the original's split-screen cars do.\n- After too long off the track in a race you are put back facing along the course, where the original puts you, not at the nearest point on the path.\n- A fallen rider's limbs now come to rest as in the original.\n- The golf cart's driver sits on the seat with hands on the wheel, and holds on from the first moment."
+        },
+        {
+          "date": "2026-12-07",
+          "downloadURL": "https://github.com/FIZL0/openmx/releases/download/v0.26.0/openmx-ios.ipa",
+          "localizedDescription": "- The supercross dirt is now as bright as on the PS2; it was drawn about a quarter too dark.\n- The supercross crowds no longer sparkle: the picture now has the PS2's soft display look, as the original does.\n- Supercross stands fade into the fog as on the PS2, and their see-through cut-outs have soft edges.\n- In a race, ride off the track and a 5-second countdown and an arrow back appear; stay off and you are put back at the last gate you crossed.\n- AI riders in a race are put back on the track too after 5 seconds off it.\n- Session markers now work for the quad, the MX vs. ATV cars and the Kiowa helicopter, each with its own set and ghosts. With markers on, the Kiowa's d-pad works the markers and the stick flies it.\n- Markers for a car in an online game now agree on every player's screen.\n- The golf cart's driver now sits and sways in the cart like a real rider.\n- Parked cars sit on their tires and react to bumps as in the original, even while asleep.\n- Rumble stops on every controller when a ride ends.\n- On the web page, the touch pad buzzes lightly on a press and at the stick's full tilt (off with the Vibration setting).\n- On the touch pad, the marker menu, camera messages and the join cue no longer sit under the face buttons.\n- Holding a diagonal with only R1 now steers as usual; the corner still does flips and 360s.",
+          "minOSVersion": "15.0",
+          "size": 14645490,
+          "version": "0.26.0"
         },
         {
           "date": "2026-12-06",
