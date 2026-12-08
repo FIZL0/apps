@@ -15,18 +15,26 @@
       "iconURL": "https://openmx.dev/icon-1024.png",
       "tintColor": "#8e0f17",
       "category": "games",
-      "version": "0.28.0",
+      "version": "0.29.0",
       "versionDate": "2026-12-08",
-      "downloadURL": "https://github.com/FIZL0/openmx/releases/download/v0.28.0/openmx-ios.ipa",
-      "size": 14675011,
+      "downloadURL": "https://github.com/FIZL0/openmx/releases/download/v0.29.0/openmx-ios.ipa",
+      "size": 14677996,
       "versions": [
         {
           "date": "2026-12-08",
-          "version": "0.28.0",
-          "downloadURL": "https://github.com/FIZL0/openmx/releases/download/v0.28.0/openmx-ios.ipa",
-          "size": 14675011,
+          "version": "0.29.0",
+          "downloadURL": "https://github.com/FIZL0/openmx/releases/download/v0.29.0/openmx-ios.ipa",
+          "size": 14677996,
           "minOSVersion": "15.0",
-          "localizedDescription": "- On the freeride tracks the ground's grass, sand and rock patterns now lie at the same angle as on the PS2. Their angle was read wrong, which left bright and dark patches where the original has none.\n- On the freeride tracks the ground looks closer to the PS2: its textures are blended and rounded as the PS2 draws them, and near the rider the ground now gets the original's fine detail texture.\n- The front tire's dirt spray now comes from the middle of the tire, like the rear's.\n- On iPhone, the game no longer crashes when you lock the phone mid-ride and come back, and a car taken from the pause menu no longer looks sunk into the ground."
+          "localizedDescription": "- In the open world, the free09 track's ground near the rider now gets the original's fine detail texture, as it already did when you ride free09 on its own.\n- On maps taken from MX vs. ATV, the ground's fine detail texture now repeats at the original's size. On some maps it was drawn too small or too large."
+        },
+        {
+          "date": "2026-12-08",
+          "downloadURL": "https://github.com/FIZL0/openmx/releases/download/v0.28.0/openmx-ios.ipa",
+          "localizedDescription": "- On the freeride tracks the ground's grass, sand and rock patterns now lie at the same angle as on the PS2. Their angle was read wrong, which left bright and dark patches where the original has none.\n- On the freeride tracks the ground looks closer to the PS2: its textures are blended and rounded as the PS2 draws them, and near the rider the ground now gets the original's fine detail texture.\n- The front tire's dirt spray now comes from the middle of the tire, like the rear's.\n- On iPhone, the game no longer crashes when you lock the phone mid-ride and come back, and a car taken from the pause menu no longer looks sunk into the ground.",
+          "minOSVersion": "15.0",
+          "size": 14675011,
+          "version": "0.28.0"
         },
         {
           "date": "2026-12-08",
