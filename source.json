@@ -15,18 +15,26 @@
       "iconURL": "https://openmx.dev/icon-1024.png",
       "tintColor": "#8e0f17",
       "category": "games",
-      "version": "0.27.0",
+      "version": "0.28.0",
       "versionDate": "2026-12-08",
-      "downloadURL": "https://github.com/FIZL0/openmx/releases/download/v0.27.0/openmx-ios.ipa",
-      "size": 14658344,
+      "downloadURL": "https://github.com/FIZL0/openmx/releases/download/v0.28.0/openmx-ios.ipa",
+      "size": 14675011,
       "versions": [
         {
           "date": "2026-12-08",
-          "version": "0.27.0",
-          "downloadURL": "https://github.com/FIZL0/openmx/releases/download/v0.27.0/openmx-ios.ipa",
-          "size": 14658344,
+          "version": "0.28.0",
+          "downloadURL": "https://github.com/FIZL0/openmx/releases/download/v0.28.0/openmx-ios.ipa",
+          "size": 14675011,
           "minOSVersion": "15.0",
-          "localizedDescription": "- Ground textures look as sharp at a distance as on the PS2: models now use the disc's own smaller texture levels, picked by distance as the PS2 does.\n- The ground on the nationals tracks is now as bright as on the PS2, and the software renderer draws stadium and nationals dirt as the GPU does.\n- The supercross seat rows now match the original's brightness.\n- The dirt bike's rear tire spray now comes from behind the tire when riding straight, not off to one side.\n- Parked cars now knock over and wake props they drive into, in a car's or a plane's world and in split screen, as in the original.\n- Sleeping parked cars still settle on their tires when another car or two planes are in the world.\n- In split screen, cars handle as the original's split-screen cars do.\n- After too long off the track in a race you are put back facing along the course, where the original puts you, not at the nearest point on the path.\n- A fallen rider's limbs now come to rest as in the original.\n- The golf cart's driver sits on the seat with hands on the wheel, and holds on from the first moment."
+          "localizedDescription": "- On the freeride tracks the ground's grass, sand and rock patterns now lie at the same angle as on the PS2. Their angle was read wrong, which left bright and dark patches where the original has none.\n- On the freeride tracks the ground looks closer to the PS2: its textures are blended and rounded as the PS2 draws them, and near the rider the ground now gets the original's fine detail texture.\n- The front tire's dirt spray now comes from the middle of the tire, like the rear's.\n- On iPhone, the game no longer crashes when you lock the phone mid-ride and come back, and a car taken from the pause menu no longer looks sunk into the ground."
+        },
+        {
+          "date": "2026-12-08",
+          "downloadURL": "https://github.com/FIZL0/openmx/releases/download/v0.27.0/openmx-ios.ipa",
+          "localizedDescription": "- Ground textures look as sharp at a distance as on the PS2: models now use the disc's own smaller texture levels, picked by distance as the PS2 does.\n- The ground on the nationals tracks is now as bright as on the PS2, and the software renderer draws stadium and nationals dirt as the GPU does.\n- The supercross seat rows now match the original's brightness.\n- The dirt bike's rear tire spray now comes from behind the tire when riding straight, not off to one side.\n- Parked cars now knock over and wake props they drive into, in a car's or a plane's world and in split screen, as in the original.\n- Sleeping parked cars still settle on their tires when another car or two planes are in the world.\n- In split screen, cars handle as the original's split-screen cars do.\n- After too long off the track in a race you are put back facing along the course, where the original puts you, not at the nearest point on the path.\n- A fallen rider's limbs now come to rest as in the original.\n- The golf cart's driver sits on the seat with hands on the wheel, and holds on from the first moment.",
+          "minOSVersion": "15.0",
+          "size": 14658344,
+          "version": "0.27.0"
         },
         {
           "date": "2026-12-07",
