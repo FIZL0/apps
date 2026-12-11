@@ -15,18 +15,26 @@
       "iconURL": "https://openmx.dev/icon-1024.png",
       "tintColor": "#8e0f17",
       "category": "games",
-      "version": "0.29.0",
-      "versionDate": "2026-12-08",
-      "downloadURL": "https://github.com/FIZL0/openmx/releases/download/v0.29.0/openmx-ios.ipa",
-      "size": 14677996,
+      "version": "0.30.0",
+      "versionDate": "2026-12-11",
+      "downloadURL": "https://github.com/FIZL0/openmx/releases/download/v0.30.0/openmx-ios.ipa",
+      "size": 14688302,
       "versions": [
         {
-          "date": "2026-12-08",
-          "version": "0.29.0",
-          "downloadURL": "https://github.com/FIZL0/openmx/releases/download/v0.29.0/openmx-ios.ipa",
-          "size": 14677996,
+          "date": "2026-12-11",
+          "version": "0.30.0",
+          "downloadURL": "https://github.com/FIZL0/openmx/releases/download/v0.30.0/openmx-ios.ipa",
+          "size": 14688302,
           "minOSVersion": "15.0",
-          "localizedDescription": "- In the open world, the free09 track's ground near the rider now gets the original's fine detail texture, as it already did when you ride free09 on its own.\n- On maps taken from MX vs. ATV, the ground's fine detail texture now repeats at the original's size. On some maps it was drawn too small or too large."
+          "localizedDescription": "- New \"16-Bit Colour\" setting in Graphics brings back the original's dithered 16-bit look. It is off by default.\n- MX vs. ATV stadium camera flashes are back: about 10 at a time from each track's crowd, with bursts at a top-3 finish and when you land a trick. They no longer wash out SX04's crowd in software rendering.\n- The sun flare is now as bright as the original's.\n- MX vs. ATV plants and bushes look like the original: they are lit the same way, their cut-out edges match, and Glamis' bushes use their full-size texture on the GPU.\n- Sharper picture when the render size is larger than the window, and models keep their detail above 448 lines.\n- Auto render scale climbs back to the device's best scale instead of staying at an older, lower one.\n- Fewer stutters at the start of a ride, because the renderer prepares its copy shaders up front.\n- Disc maps placed in an open world now look the same on the GPU as when ridden alone, and ground paint layers turn correctly on the GPU.\n- If a sound device never opens, the game no longer hangs. It gives up on the device after 5 seconds."
+        },
+        {
+          "date": "2026-12-08",
+          "downloadURL": "https://github.com/FIZL0/openmx/releases/download/v0.29.0/openmx-ios.ipa",
+          "localizedDescription": "- In the open world, the free09 track's ground near the rider now gets the original's fine detail texture, as it already did when you ride free09 on its own.\n- On maps taken from MX vs. ATV, the ground's fine detail texture now repeats at the original's size. On some maps it was drawn too small or too large.",
+          "minOSVersion": "15.0",
+          "size": 14677996,
+          "version": "0.29.0"
         },
         {
           "date": "2026-12-08",
