@@ -377,11 +377,19 @@
       "iconURL": "https://opentennis.dev/icon-180.png",
       "tintColor": "#2fae4a",
       "category": "games",
-      "version": "2.5.1",
-      "versionDate": "2026-12-13",
-      "downloadURL": "https://github.com/FIZL0/opentennis/releases/download/v2.5.1/opentennis-ios.ipa",
-      "size": 43256306,
+      "version": "2.5.2",
+      "versionDate": "2026-12-15",
+      "downloadURL": "https://github.com/FIZL0/opentennis/releases/download/v2.5.2/opentennis-ios.ipa",
+      "size": 43260526,
       "versions": [
+        {
+          "version": "2.5.2",
+          "date": "2026-12-15",
+          "downloadURL": "https://github.com/FIZL0/opentennis/releases/download/v2.5.2/opentennis-ios.ipa",
+          "size": 43260526,
+          "minOSVersion": "15.0",
+          "localizedDescription": "- Instant replays no longer flash a fast-forward at their start or after you skip one. The picture holds still until the replay begins, and replays open near the end of the rally.\n- Instant replays of an ace now start before the serve and show it in slow motion, as in the original game.\n- The ball is as bright as in the original game on every court again (it looked dull on some).\n- Web: importing your disc now works when the browser's storage is nearly full, and browsers stuck on an old offline version update again.\n- Touch screens: the on-screen pad hides while a match is paused and comes back when you resume.\n- Touch screens: on character select, the Favorite button now sits beside Confirm instead of over the character, and your seat is called Touch instead of Keyboard.\n- Mode pages now say Local in the title band, never Friends.\n- Graphics › Advanced settings now explain what each value does, and Low Shadows From is greyed out unless Shadows is set to Low."
+        },
         {
           "version": "2.5.1",
           "date": "2026-12-13",
