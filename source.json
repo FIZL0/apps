@@ -7,6 +7,368 @@
   "subtitle": "Open remasters by FIZL0",
   "apps": [
     {
+      "name": "openMX",
+      "bundleIdentifier": "io.github.fizl0.openmx",
+      "developerName": "FIZL0",
+      "subtitle": "A remaster of MX Unleashed (PS2)",
+      "localizedDescription": "MX Unleashed (PS2, 2004) rewritten: the original's physics, tricks and timing, on today's screens. Plays from your own disc image (USA, SLUS-20767), no game data included: put the ISO in Files → On My iPhone → openMX. Touch controls or a controller.",
+      "iconURL": "https://openmx.dev/icon-1024.png",
+      "tintColor": "#8e0f17",
+      "category": "games",
+      "version": "0.30.0",
+      "versionDate": "2026-12-11",
+      "downloadURL": "https://github.com/FIZL0/openmx/releases/download/v0.30.0/openmx-ios.ipa",
+      "size": 14688302,
+      "versions": [
+        {
+          "date": "2026-12-11",
+          "version": "0.30.0",
+          "downloadURL": "https://github.com/FIZL0/openmx/releases/download/v0.30.0/openmx-ios.ipa",
+          "size": 14688302,
+          "minOSVersion": "15.0",
+          "localizedDescription": "- New \"16-Bit Colour\" setting in Graphics brings back the original's dithered 16-bit look. It is off by default.\n- MX vs. ATV stadium camera flashes are back: about 10 at a time from each track's crowd, with bursts at a top-3 finish and when you land a trick. They no longer wash out SX04's crowd in software rendering.\n- The sun flare is now as bright as the original's.\n- MX vs. ATV plants and bushes look like the original: they are lit the same way, their cut-out edges match, and Glamis' bushes use their full-size texture on the GPU.\n- Sharper picture when the render size is larger than the window, and models keep their detail above 448 lines.\n- Auto render scale climbs back to the device's best scale instead of staying at an older, lower one.\n- Fewer stutters at the start of a ride, because the renderer prepares its copy shaders up front.\n- Disc maps placed in an open world now look the same on the GPU as when ridden alone, and ground paint layers turn correctly on the GPU.\n- If a sound device never opens, the game no longer hangs. It gives up on the device after 5 seconds."
+        },
+        {
+          "date": "2026-12-08",
+          "downloadURL": "https://github.com/FIZL0/openmx/releases/download/v0.29.0/openmx-ios.ipa",
+          "localizedDescription": "- In the open world, the free09 track's ground near the rider now gets the original's fine detail texture, as it already did when you ride free09 on its own.\n- On maps taken from MX vs. ATV, the ground's fine detail texture now repeats at the original's size. On some maps it was drawn too small or too large.",
+          "minOSVersion": "15.0",
+          "size": 14677996,
+          "version": "0.29.0"
+        },
+        {
+          "date": "2026-12-08",
+          "downloadURL": "https://github.com/FIZL0/openmx/releases/download/v0.28.0/openmx-ios.ipa",
+          "localizedDescription": "- On the freeride tracks the ground's grass, sand and rock patterns now lie at the same angle as on the PS2. Their angle was read wrong, which left bright and dark patches where the original has none.\n- On the freeride tracks the ground looks closer to the PS2: its textures are blended and rounded as the PS2 draws them, and near the rider the ground now gets the original's fine detail texture.\n- The front tire's dirt spray now comes from the middle of the tire, like the rear's.\n- On iPhone, the game no longer crashes when you lock the phone mid-ride and come back, and a car taken from the pause menu no longer looks sunk into the ground.",
+          "minOSVersion": "15.0",
+          "size": 14675011,
+          "version": "0.28.0"
+        },
+        {
+          "date": "2026-12-08",
+          "downloadURL": "https://github.com/FIZL0/openmx/releases/download/v0.27.0/openmx-ios.ipa",
+          "localizedDescription": "- Ground textures look as sharp at a distance as on the PS2: models now use the disc's own smaller texture levels, picked by distance as the PS2 does.\n- The ground on the nationals tracks is now as bright as on the PS2, and the software renderer draws stadium and nationals dirt as the GPU does.\n- The supercross seat rows now match the original's brightness.\n- The dirt bike's rear tire spray now comes from behind the tire when riding straight, not off to one side.\n- Parked cars now knock over and wake props they drive into, in a car's or a plane's world and in split screen, as in the original.\n- Sleeping parked cars still settle on their tires when another car or two planes are in the world.\n- In split screen, cars handle as the original's split-screen cars do.\n- After too long off the track in a race you are put back facing along the course, where the original puts you, not at the nearest point on the path.\n- A fallen rider's limbs now come to rest as in the original.\n- The golf cart's driver sits on the seat with hands on the wheel, and holds on from the first moment.",
+          "minOSVersion": "15.0",
+          "size": 14658344,
+          "version": "0.27.0"
+        },
+        {
+          "date": "2026-12-07",
+          "downloadURL": "https://github.com/FIZL0/openmx/releases/download/v0.26.0/openmx-ios.ipa",
+          "localizedDescription": "- The supercross dirt is now as bright as on the PS2; it was drawn about a quarter too dark.\n- The supercross crowds no longer sparkle: the picture now has the PS2's soft display look, as the original does.\n- Supercross stands fade into the fog as on the PS2, and their see-through cut-outs have soft edges.\n- In a race, ride off the track and a 5-second countdown and an arrow back appear; stay off and you are put back at the last gate you crossed.\n- AI riders in a race are put back on the track too after 5 seconds off it.\n- Session markers now work for the quad, the MX vs. ATV cars and the Kiowa helicopter, each with its own set and ghosts. With markers on, the Kiowa's d-pad works the markers and the stick flies it.\n- Markers for a car in an online game now agree on every player's screen.\n- The golf cart's driver now sits and sways in the cart like a real rider.\n- Parked cars sit on their tires and react to bumps as in the original, even while asleep.\n- Rumble stops on every controller when a ride ends.\n- On the web page, the touch pad buzzes lightly on a press and at the stick's full tilt (off with the Vibration setting).\n- On the touch pad, the marker menu, camera messages and the join cue no longer sit under the face buttons.\n- Holding a diagonal with only R1 now steers as usual; the corner still does flips and 360s.",
+          "minOSVersion": "15.0",
+          "size": 14645490,
+          "version": "0.26.0"
+        },
+        {
+          "date": "2026-12-06",
+          "downloadURL": "https://github.com/FIZL0/openmx/releases/download/v0.25.0/openmx-ios.ipa",
+          "localizedDescription": "- MX vs. ATV's monster truck and baja now seat their driver where MX vs. ATV does: lower in the seat, hands on the wheel. The buggy's driver sits there too, in MX Unleashed's buggy pose.\n- MX vs. ATV's sandrail driver now sits in the seat with hands on the wheel, as MX vs. ATV does. The buggy, baja and monster truck drivers play MX vs. ATV's own steering poses. This needs the MX vs. ATV car pack built again; an older pack keeps the old poses.\n- MX Unleashed's monster truck driver now sits where the original seats them: about a foot lower in the cab.\n- MX vs. ATV's cars: the driver now turns the wheel and leans as you steer, as in MX vs. ATV. Before, the driver held the wheel straight.\n- Desktop controllers now work through Steam Input, including the Steam Controller. A controller that Steam already manages no longer counts twice (Windows, Mac, Linux).\n- Started from Steam on Linux under Wayland, the game opens in XWayland mode so Steam applies the game's controller layout. To keep native Wayland, set OPENMX_WAYLAND=1.\n- Sound that cut out until a restart now comes back on its own after a device change, a stall or a stream error.\n- Races now show \"Wrong Way!\" and \"Off Track\" warnings on the HUD, as the original does.\n- Supercross crowds use their own textures and animate as in the original, at the original's brightness. A stray see-through green box near the sx24 finish tower is gone.\n- Races show the race map in the radar's place. Free ride keeps its own map.\n- With the \"MX vs. ATV\" trick setting, 360 backflips and 360 front flips work again: both turn together.\n- A poof (put-back) or a session-marker teleport now cancels the trick in progress, so its points are not banked.\n- Touch controls: the session-marker d-pad works in every car, as it does on the bike. It moved to the top left, above the stick.\n- Phone: the Phone graphics preset keeps sharp ground textures again. They had gone blurry in MX World.\n- MX World's flatbed trucks are drawn where you hit them, so no invisible obstacles sit on the road behind them.",
+          "minOSVersion": "15.0",
+          "size": 14544444,
+          "version": "0.25.0"
+        },
+        {
+          "date": "2026-12-05",
+          "downloadURL": "https://github.com/FIZL0/openmx/releases/download/v0.24.0/openmx-ios.ipa",
+          "localizedDescription": "- The buggy's and baja's driver now sit in the seat, not with their helmet out of the roof; the monster truck's driver sits in its cab.\n- On a computer with the Auto graphics preset, the game now lowers its render scale when the graphics card falls behind, and raises it back when it catches up.\n- On iPhone, the menus and a paused ride now rest at 30 frames a second, saving battery; iOS was still drawing them at 60.\n- A rider's wrecked bike now knocks parked cars and the monster truck about in split screen and online too, as it does in a single-player ride; and parked cars woken by a plane in split screen behave as in a single ride.\n- A parked monster truck hit by wrecked bikes and a fallen rider now bounces more like the original.",
+          "minOSVersion": "15.0",
+          "size": 14505100,
+          "version": "0.24.0"
+        },
+        {
+          "date": "2026-12-04",
+          "downloadURL": "https://github.com/FIZL0/openmx/releases/download/v0.23.0/openmx-ios.ipa",
+          "localizedDescription": "- Coming back to the game on a phone no longer stutters on the first frame.\n- On phones, menus rest at 30 fps to save battery, and go back to full speed at once when you touch or press anything; rides keep the full rate.\n- On Android, the screen itself is asked to slow down while you sit in the menus.\n- In split screen, two planes flown together now hit and push the parked cars and truck, just as one plane does.",
+          "minOSVersion": "15.0",
+          "size": 14487701,
+          "version": "0.23.0"
+        },
+        {
+          "date": "2026-12-04",
+          "downloadURL": "https://github.com/FIZL0/openmx/releases/download/v0.22.0/openmx-ios.ipa",
+          "localizedDescription": "- A ride no longer starts with the rider's arms out for a moment: the rider is seated with hands on the grips from the first frame.\n- On phones, the Phone and Low graphics presets draw freeride map ground much faster.\n- The Auto graphics setting now steps down when frames are missed, and keeps watching for the rest of the ride.\n- The mod store no longer runs out of open files or gets stuck; previews load six at a time.\n- A trick pack installed from the store is switched on after Reload Mods when the Tricks row was on Original.\n- In split screen, bikes now hit and push the parked helicopter.",
+          "minOSVersion": "15.0",
+          "size": 14391069,
+          "version": "0.22.0"
+        },
+        {
+          "date": "2026-12-03",
+          "downloadURL": "https://github.com/FIZL0/openmx/releases/download/v0.21.0/openmx-ios.ipa",
+          "localizedDescription": "- Phone touch controls get a small d-pad, so you can pick up, put down and ride back to session markers\n- The browser's touch controls get the same small d-pad for session markers, and the on-screen display and hints stay clear of it\n- The other games' five machine packs are now on the mod store\n- Riders' bikes are now checked in the original game's order, so online play and replays stay closer to the original after a bike is put away\n- Fix: a monster truck that wakes up now meets the bike's wheels correctly only after the bike looks around afresh, closer to the original's truck collisions\n- Fix: a put-away car no longer stays in the bike's truck list\n- Fix: mods installed from the store now match between players, since the store's own file no longer counts toward a mod's hash",
+          "minOSVersion": "15.0",
+          "size": 14404310,
+          "version": "0.21.0"
+        },
+        {
+          "date": "2026-11-23",
+          "downloadURL": "https://github.com/FIZL0/openmx/releases/download/v0.20.0/openmx-ios.ipa",
+          "localizedDescription": "- The mod store carries every kind of mod: machine packs and handling mods install and upload there too, each checked before it installs\n- MXA Track Studio tracks: drop an .mxatrack file in mods/tracks and ride it (new, and not yet tried on many tracks)\n- Props Put Back (Game Modifiers, off by default): knocked-over props go back when you reset or cross the start line\n- A car you drive now hits and pushes the parked cars, alone and in split screen; a switched car restarts from its own safe spot\n- Split screen: AI riders, a flown plane and thrown riders meet the parked cars, and a downed rider's bike strikes the other riders' bikes\n- Online riders' bodies move as they do offline\n- Phone apps: landscape only, and the screen stays on while anything downloads\n- iPhone Safari: rides on maps with no roads no longer break\n- Big worlds no longer stall for a moment when you come back from the pause",
+          "minOSVersion": "15.0",
+          "size": 14398978,
+          "version": "0.20.0"
+        },
+        {
+          "date": "2026-11-21",
+          "downloadURL": "https://github.com/FIZL0/openmx/releases/download/v0.19.0/openmx-ios.ipa",
+          "localizedDescription": "- Photo mode from the pause menu: freeze the ride, fly a free camera (move, orbit, roll, zoom) and save a full-size picture with no HUD\n- Auto Photos (Settings → Display): pictures taken by themselves at a wreck, a landed trick and the race results screen\n- First-person camera, the disc's own, with the rider's head roll on screen; sliders for head bob, eye height, eye distance and FOV on the Camera page\n- Camera sliders for each camera preset: Angle, Look Lag and Follow Lag\n- Dual-stick leaning (Controls tab, per player): left stick steers, right stick leans, R3 looks back\n- Physics editor (Settings → Ride, off by default): 25 handling knobs for your bike, saved as a handling mod you can also ride online when every rider holds it\n- The parked machines now stay put in play: bikes strike and push the parked cars, the plane and the helicopter, in split screen too\n- AI riders steer round every local player's bike in split screen\n- Races: the outro plays at the finish, the crowd cheers and boos as places change, and each race lays out a fresh grid\n- AI riders' and your rider's grid animations play as the original's in races\n- The Untamed quad's exhaust smoke comes off its exhaust\n- Smoother frames on the desktop and Android",
+          "minOSVersion": "15.0",
+          "size": 14323956,
+          "version": "0.19.0"
+        },
+        {
+          "date": "2026-11-18",
+          "downloadURL": "https://github.com/FIZL0/openmx/releases/download/v0.18.0/openmx-ios.ipa",
+          "localizedDescription": "- Races with AI riders run start to finish: the 30-second board at the lights, laps to the end, the tip popup and fade at the outro, and the results board\n- Career rounds pick their AI rosters as the original does\n- New rider Statistics page (Square on the race pick): your Global and Racing Statistics as the original shows them, in miles or kilometres\n- Every seat in a multiplayer ride flies its own plane or helicopter and wears its own flier picks\n- Car acceleration over 100% keeps a car's nose down and its tires gripping: the baja no longer spins its rear wheels, and the monster truck no longer tips onto its tail\n- Planes flown together knock props across a world's wrap-around edge\n- More dust: foot dust, front tire sprays and exhaust now come off the right spots\n- Each bike's engine note in a race starts as the original's does",
+          "minOSVersion": "15.0",
+          "size": 13904834,
+          "version": "0.18.0"
+        },
+        {
+          "date": "2026-11-18",
+          "downloadURL": "https://github.com/FIZL0/openmx/releases/download/v0.17.0/openmx-ios.ipa",
+          "localizedDescription": "- AI riders race the way the original's do: they follow the track's own racing lines and jump plans, keep laps with the race cards, and draw on the race's one random generator, so a race plays out as the original's\n- Unlock Shop: spend the trick points you have banked on the disc's unlockables, as in the original; bought items are kept with your riders\n- The results screen saves your stats (riding time, distance, preloads, clutches, wrecks) and adds your trick score to your profile's points, and its Restart, Quit and Next buttons work as the original's\n- MX vs. ATV Untamed's quad rides with its own model, materials, rider, engine sounds, dust and camera, and Untamed's sandrail comes as an off-by-default car\n- MX vs. ATV's plane is built with its own weight and balance and hits the ground and props the way that game does; the helicopter's put-back sets it down on the ground\n- MX vs. ATV stunts are timed and scored that game's way on trick-pack rides\n- The baja, buggy and monster truck move their wheels, axles and suspension as in the original, land whole when thrown back from the map's edge, and park at their own track in a world\n- Car acceleration over 100% no longer holds a car in place at its launch, and taken cars no longer stand a tire too high\n- Game Modifiers' gravity and air drag now apply to the helicopter and cars too\n- Props knocked by a plane, bike or car knock into each other, also across a world's wrap-around edge\n- Drop gates lower out of the way once riders pass, on the nature tracks that have them\n- With Air Wrecks off, landing upside down or on your back still wrecks you\n- The stock bike no longer speeds up while coasting or gets flung to top speed when its back wheel spins in the air\n- The bikes' dust comes off the back wheel where the swingarm puts it\n- The Song list groups songs under a heading for each game\n- iPhone: maps draw fully again after you come back to the app",
+          "minOSVersion": "15.0",
+          "size": 13860758,
+          "version": "0.17.0"
+        },
+        {
+          "date": "2026-11-17",
+          "downloadURL": "https://github.com/FIZL0/openmx/releases/download/v0.16.0/openmx-ios.ipa",
+          "localizedDescription": "- **Races have riders to race.** AI riders line up on the grid and race you lap for lap, drawn on the track like any rider. Split-screen players race together in one race, with the AI riders behind them on the grid.\n- The race HUD waves the white flag on the last lap and the checkered flag at the finish, as the original does.\n- **Hall of Fame:** the original's record tables, with name entry when you set a mark and a Hall of Fame screen after the race. Wins, races and records are kept in your rider's profile.\n- **MX vs. ATV's cars can be seen and heard now.** Each car is drawn with its own chassis, tires and chase camera, plays its own engine sound, seats its driver, and throws dirt and dust. Pick one from the new Car row in the Garage (it still needs the cars pack from your own copy of *MX vs. ATV Unleashed*, as in 0.15.0).\n- The buggy and the monster truck show in the Garage's machine tiles with the other machines, and they get back on their wheels after landing on the roof.\n- MX vs. ATV's quad rides online and meets the bikes, online and in split screen.\n- A world mod with no picture gets a top-down map of its ground in the menu.\n- Big worlds use less memory, and give it back while you are in the menus.\n- On a Mac, game pads work.\n- In the browser and on iPhone, you can drag a Controllers card to change which pad is which player.",
+          "minOSVersion": "15.0",
+          "size": 13735980,
+          "version": "0.16.0"
+        },
+        {
+          "date": "2026-11-15",
+          "downloadURL": "https://github.com/FIZL0/openmx/releases/download/v0.15.0/openmx-ios.ipa",
+          "localizedDescription": "- **An early look at MX vs. ATV Unleashed's five cars** (buggy, monster truck, baja, golf cart and sandrail), driven with that game's own physics. They are an addition, off by default, and need your own copy of *MX vs. ATV Unleashed* (PS2): build the cars pack from it with [openmx-mods](https://github.com/FIZL0/openmx-mods)' `import-atv cars`, put it in the game's `mods/machines/` folder and turn Read the Mods Folder on. There is no Garage row for them yet: add a line such as `mxvatv_car = buggy` (or `monstertruck`, `baja`, `golfcart`, `sandrail`) to `settings.txt` beside your disc, then take the car with Switch To Machine on the pause menu. While it's on, Game Modifiers has an MX vs. ATV Cars category for top speed, acceleration, grip and suspension. For now the cars are invisible and silent, and they're offline only. Drawing them, their sound and a Garage row come in a later release.\n- openMX now runs on Apple Silicon Macs (M1 and later): open the .dmg from the release page and drag openMX onto Applications.\n- MX vs. ATV's quad, cars, biplane and Kiowa: the chase camera follows each of them the way MX vs. ATV does, on that machine's own camera settings from its pack.\n- MX vs. ATV's quad: its rider takes that game's own quad poses and plays its stunt moves in the air.",
+          "minOSVersion": "15.0",
+          "size": 13540263,
+          "version": "0.15.0"
+        },
+        {
+          "date": "2026-11-14",
+          "downloadURL": "https://github.com/FIZL0/openmx/releases/download/v0.14.0/openmx-ios.ipa",
+          "localizedDescription": "- Races have other riders: a one-player race puts AI riders in every other lane of the grid (pick how many in Race Setup). They wait behind the gate with you, collide with you, and are counted in your place, the lap ranking and the results board. They are not drawn on screen yet, and after the drop they don't follow the track's racing line yet. Both come in a later release.\n- The start gate drops on screen: when the countdown ends, the gate falls forward on every Supercross and National track.\n- The pause menu has a Garage: change machines from a page of tiles with previews, without leaving the ride. Triangle swaps back to the machine you rode last, and the pause shows a LAST MACHINE box beside Now Playing. The Garage's Machines tab is now a grid of tiles too.\n- MX World on iPhone and iPad: fewer hitches. Coming back from the app switcher and jumping to a marker no longer freeze the ride for a moment.\n- MX Unleashed: WORLD has its tracks spread more evenly, without the long empty stretches at the world's edges.\n- MX vs. ATV's quad (the addition) has its own chase camera, engine sound and tire dirt, and is drawn with working suspension, wheels and handlebars and its rider on it.\n- In MX World, the trucks, knockable props and moving toys of every track are solid now: you can hit them and knock them over.\n- The Air Wrecks help says what it does: with Air Wrecks off, a high nose-first landing is ridden out.",
+          "minOSVersion": "15.0",
+          "size": 13515722,
+          "version": "0.14.0"
+        },
+        {
+          "date": "2026-11-14",
+          "downloadURL": "https://github.com/FIZL0/openmx/releases/download/v0.13.1/openmx-ios.ipa",
+          "localizedDescription": "- iPhone and iPad: music plays again. When another app's audio is playing, the game's music now holds as PAUSED instead of going silent while the menu says it is playing. Press play on the music (Play Music in Settings → Audio, or the pause menu's music player) and the game's music takes over.\n- Supercross stadiums and the nationals have their dirt textures and ground detail again, on every platform. They had been drawn in one flat dirt colour.\n- Races no longer show free ride's challenge markers (the hit event on Los Angeles and other tracks): a race loads none of free ride's events, radar icons or zones.\n- iPhone and iPad: smoother riding. Each picture is now timed to the screen's refresh, which fixes a stutter where the bike and camera moved in uneven steps.\n- Still missing from races: the other riders on the grid and the gate dropping on screen. They come in the next release.",
+          "minOSVersion": "15.0",
+          "size": 13313850,
+          "version": "0.13.1"
+        },
+        {
+          "date": "2026-11-13",
+          "downloadURL": "https://github.com/FIZL0/openmx/releases/download/v0.13.0/openmx-ios.ipa",
+          "localizedDescription": "- Race is on the main menu: pick a Supercross track (named by city, Los Angeles to Atlanta), set up the race and line up behind the gate. The countdown holds every rider until the drop, the HUD shows your lap and place, and the race ends on the results board with tips, Hall of Fame marks and win records.\n- Supercross races no longer throw you off the map at the start. Only the nationals and freestyle maps keep the out-of-bounds edge.\n- The Garage's Bike and Fliers tabs are now one Machines tab, with bike class, bike, paint, driving model and every flier kind. Each player flies their own plane and helicopter picks, and the fliers show on the Garage stage.\n- The Bike tab has a Handling row: ride with the original's handling, or with a trick pack's MX vs. ATV or Untamed handling.\n- Fliers pack skins have names. Switch To Machine on the pause menu can change your flier's skin mid-ride.\n- Fliers work online. A pack's plane can be picked whenever every player in the room has that pack; skins a room doesn't offer are greyed out, with the reason.\n- MX vs. ATV's quad comes as an addition that is off by default. Pick it from the Garage's Quad row, then take it with Switch To Machine on the pause menu. While it's on, Game Modifiers has an ATV category for its top speed, acceleration, grip and suspension. Online, every player's quad has to match the host's pack.\n- Settings → Audio → Songs From turns each game's music on or off.\n- Cars and the Kiowa now wrap round at the edges of a wrapped world instead of being thrown.\n- Android: the ride pauses when the app goes to the background, settings are saved, and the back button works as Escape.\n- Browser on phones (iPhone Safari): fixed \"gpu: encoder state is invalid\" when a ride starts. If WebGPU fails during a ride, the page restarts on WebGL.",
+          "minOSVersion": "15.0",
+          "size": 13228884,
+          "version": "0.13.0"
+        },
+        {
+          "date": "2026-11-06",
+          "downloadURL": "https://github.com/FIZL0/openmx/releases/download/v0.12.0/openmx-ios.ipa",
+          "localizedDescription": "- The Garage has a Fliers tab: pick your plane and helicopter from every installed machine pack (MX Unleashed's own, and MX vs. ATV's Pitts, Spitfire, Kiowa and Little Bird with the fliers pack), with no Fliers setting to turn on. Your old Fliers and Flier Skin settings carry over. Previews, skin buttons and the mid-ride picker come next.\n- The pilot now sits in the Spitfire's and the Little Bird's seat instead of poking out underneath.\n- MX vs. ATV's biplane wrecks and recovers as in that game.\n- Phones and tablets: the speedometer sits top right, right under the FPS counter (or in its place when Show FPS is off).\n- Phones and tablets: the Resume Ride offer is gone.\n- Phones and tablets: a controller you connect always takes over player 1 from the touch pad, mid-ride too.\n- Taking a player's controller away on the Controllers screen now takes that player out of the ride.",
+          "minOSVersion": "15.0",
+          "size": 12897941,
+          "version": "0.12.0"
+        },
+        {
+          "date": "2026-11-05",
+          "downloadURL": "https://github.com/FIZL0/openmx/releases/download/v0.11.0/openmx-ios.ipa",
+          "localizedDescription": "- **New machines: MX vs. ATV Unleashed's biplane and Kiowa.** Turn them on in Settings → Ride: set **Fliers** to *MX vs. ATV* and pick one of the four looks under **Flier Skin** (skins 1–2 are the familiar shape, 3–4 a second model with its own handling). The garage and the pause menu's Switch To Machine then give you that game's own planes and helicopters, flown with its own physics. They need your own copy of *MX vs. ATV Unleashed* (PS2): build the fliers pack from it with [openmx-mods](https://github.com/FIZL0/openmx-mods)' `import-atv fliers` and put it in the game's `mods/machines/` folder (with Read the Mods Folder on). Off by default, and offline only: online rides and rooms still fly MX Unleashed's\n- **Android**: openMX now comes as an Android app (Android 8+, `openmx-android.apk`). Install it, pick your ISO on first start, and play with touch controls or a controller; the game offers its own updates\n- On phones and in the browser with the touch controls, the speedometer and preload meter now sit at the top right, out of your thumbs' way\n- Phones hold the big combined worlds with far less memory, and on the iPhone a world that was loading while you switched apps now finishes its ground when you come back instead of leaving holes\n- MX World's first ride builds about nine times faster (about 20 seconds instead of 3 minutes)\n- The combined Free Ride and Nationals worlds no longer have flat empty patches between maps, and a wrapped world's seam is as narrow as the joins between its maps\n- On the iPhone: the game plays with the ring/silent switch on and alongside other apps' music, its sound comes back after a call or a trip to the home screen, it no longer burns battery while in the background, and a controller keeps its seat after you switch apps\n- Trick packs' extra tricks now go on the simplest buttons first (Cross, Square, then with R1)\n- Delete Preset on Game Modifiers and Cameras now asks before deleting\n- Joining a LAN room by its code no longer sometimes misses the host\n- Uploading a big mod to the mod store no longer reads the whole file into memory first\n- On the Controllers screen you can now drag a controller's card with the mouse onto another seat to move it there, or swap it with the controller already on it.\n- On the iPhone, the menu and ride hints now show PlayStation buttons (✕ ○ □ △) while you play on the on-screen touch controls, as the browser's already did\n- Mod store downloads and uploads now show in a bar at the top of every menu screen, and when they finish you are asked to reload the new mods (now, later with Select on Reload Mods, or when you press Play)\n- With a controller plugged in on desktop, in the browser or on the iPhone, the menu hints now show that controller's buttons once you use it, instead of the keyboard's keys\n- On the iPhone, a swipe up from the bottom of the screen during a ride or in the menus no longer leaves the game straight away: the first swipe only brings up the home bar, and a second one leaves",
+          "minOSVersion": "15.0",
+          "size": 12894773,
+          "version": "0.11.0"
+        },
+        {
+          "date": "2026-11-04",
+          "downloadURL": "https://github.com/FIZL0/openmx/releases/download/v0.10.3/openmx-ios.ipa",
+          "localizedDescription": "- **Big worlds load far faster and use less memory.** \"Every game: one world\" starts riding in about 4 seconds instead of 30, and needs about 1.9 GB instead of 2.7 GB; the other combined worlds load about four times faster. Far-off ground is drawn at lower detail and streams in as you ride, so a Steam Deck no longer runs out of memory on them\n- Track and world pictures in the track pick are made once and kept, instead of being re-shot in the background (which could take a big world's worth of memory)\n- **Fog is now one slider**, from the original's distance out to the whole map, showing how far you can see\n- Settings with three or more choices open a dropdown list\n- A **Button Icons** setting (Auto by default) picks which controller's button pictures the game shows\n- The track pick has a **Favourites** filter in place of Wrecks, and the Worlds filter now lists MX Unleashed's own disc worlds\n- **Game Modifiers by machine:** pick Bike, Biplane, Kiowa, Cars or World and see only that machine's settings; online, the cars' modifiers reach every player's cars\n- A new **Untamed handling** choice rides the bike with MX vs. ATV Untamed's tuning, backflip and 360s\n- Holding R1 with Cross or Square now does the plain trick when there's no R1 version of it, instead of nothing\n- Driven cars bump into the riders' bikes in split screen and online, and a crashed rider's bike gets hit by planes flown into it\n- Knocking props about makes their collision sounds, as in the original\n- A reset (L1+R1 or a wreck's put-back) shows the rider at the new spot at once, camera and all\n- The biplane camera keeps the plane in view through a climb or a loop\n- The splash screen's button hint no longer floats above the bottom of the screen",
+          "minOSVersion": "15.0",
+          "size": 12755435,
+          "version": "0.10.3"
+        },
+        {
+          "date": "2026-11-03",
+          "downloadURL": "https://github.com/FIZL0/openmx/releases/download/v0.10.2/openmx-ios.ipa",
+          "localizedDescription": "- **Fixed: the game crashed when a second player joined** (seen on the Steam Deck). Player 2 can now plug in a pad mid-ride, press Cross or Start, and go straight to split screen; a join that can't be set up now says why in the pause menu instead of closing the game\n- A new **Tricks page in the pause menu** lists every trick your ride has, with its buttons and points, and your own rider performs the one you pick live\n- The Kiowa helicopter crashes as the original's does, its pilot sits and leans as in the original, and a rotor strike throws its blades, which are drawn and land on the ground\n- Driven cars lay tire tracks, keep the camera you start them on, appear on the Camera page and have the original's Lookback Cam\n- Online, every car works for both players (buggy, baja and monster truck, both players driving at once), each followed by its own camera\n- The rider no longer leans twice as far as they should in hard turns\n- A braked bike next to the train is no longer shoved by it\n- A crashed bike wakes and knocks the company truck as in the original, and planes flown together in split screen or online knock props\n- Bailing out of a trick into a wreck starts the fall from the trick's pose, as the original does\n- Browser: the game runs on WebGL2 in Firefox, picking the disc no longer waits on Firefox's storage prompt, mod tracks show their pictures, and the mod store no longer hides a mod for an hour after one failed download",
+          "minOSVersion": "15.0",
+          "size": 12545841,
+          "version": "0.10.2"
+        },
+        {
+          "date": "2026-11-03",
+          "downloadURL": "https://github.com/FIZL0/openmx/releases/download/v0.10.1/openmx-ios.ipa",
+          "localizedDescription": "- **Smoother split screen.** Two players riding no longer rebuild the world around each bike every tick, the rider's body costs a fifth less, and the game steps on its own thread beside the picture, so a split-screen frame costs the slower of the two instead of both together\n- **Cars you drive are drawn**, on every track and world, with their suspension, steering and spinning tires; each has its own chase camera, its own engine sound and its own dust, dirt and exhaust\n- Cars work online: a player can switch into a buggy, monster truck or baja in an online game\n- Trick packs stack: each installed pack has its own On/Off switch under Settings > Ride, and Cross and Square combine with the other trick buttons as the original's do\n- The High preset keeps a far fog (eight times the original's) instead of drawing the whole map; Whole Map is still a Draw Distance choice\n- The version line and the menu's corner just say the version and build\n- A trick lets the rider's body go and takes it back on the original's tick, and a restart fades from the rider as drawn\n- The bike fades into a trick that follows another as the original's does\n- A truck that drives into a parked plane, a wreck or a prop wakes and is knocked about as in the original; a struck truck's cab is thrown as the original throws it\n- A fallen rider's body meets knockable props at rest, the props see the wreck bike and the wreck bike's tumble is thrown by a ball's hit\n- MX vs. ATV handling: the wreck clock and put-back follow MX vs. ATV's\n- Online seats that start in the biplane stand where the offline plane does\n- A plane flown into the ground puffs dust where it hits again",
+          "minOSVersion": "15.0",
+          "size": 12468382,
+          "version": "0.10.1"
+        },
+        {
+          "date": "2026-11-02",
+          "downloadURL": "https://github.com/FIZL0/openmx/releases/download/v0.10.0/openmx-ios.ipa",
+          "localizedDescription": "- **The native sim.** Every download now runs the original's physics on your machine's plain floats instead of copying the PS2's arithmetic: about twice as fast, so split screen on a Steam Deck holds 60 fps. It is no longer bit-for-bit with the original (rides feel the same, but can part by a hair over time). Online games meet only other native builds of the same version, not 0.9.x. A recorded tape now names its sim; tapes from older versions still play, but may drift from what was recorded. The menu's corner and `--version` say \"native sim\"\n- The splash shows a New version notice with its Update, Download or Refresh button, and the build's version (or commit) small in its corner; the website's header shows it too\n- The Kiowa helicopter: park it, switch into it, fly it and wreck it, with its engine, rotor wash and wreck sounds\n- The rider is drawn from the riding ragdoll, with the original's give in the body\n- Knockable props (free06's eyeballs, free09's balls) are knocked by a fallen rider, by the biplane and by each other; the biplanes in split screen and online hit each other\n- Trucks you hit move as physical bodies, and a bike can ride on top of them\n- Flips score as the original's again (the flip-at-the-start scoring is gone)\n- Worlds can be downloaded from the mod store, on the desktop and in the browser, which now sees every mod the store installed; an MX World load can be cancelled\n- The Garage's bike, paint and class pickers answer at once, one step per press\n- MX vs. ATV handling works online: the room carries the Handling setting\n- Under World Sky Global each map keeps its own sunlight\n- Automatic render scale judges by the graphics card's own time, so it no longer drops and stays low\n- Browser: pads the browser does not map keep their d-pad and triggers",
+          "minOSVersion": "15.0",
+          "size": 12267052,
+          "version": "0.10.0"
+        },
+        {
+          "date": "2026-11-02",
+          "downloadURL": "https://github.com/FIZL0/openmx/releases/download/v0.9.5/openmx-ios.ipa",
+          "localizedDescription": "- iPhone: with rotation lock on, the game now opens in landscape, and stays landscape after the phone is put down and picked up again.\n- MX Unleashed's worlds: WORLD (every map at once, the freerides in its middle), the freeride maps and every national. The maps sit much closer together, with smoother ground where they meet, and the track list shows each world's full name.\n- free09's beach balls and other props get knocked around by your bike, and by a tumbling bike after a wreck. The bike's wheels can ride on them.\n- Drive the three cars: switch into one from the pause menu.\n- Split screen and online: a flown biplane and a riding bike now hit each other.\n- Online: put-backs and trick starts now show for the other riders, and a room on a mod track seats only riders with the same mod.\n- Mods: music packs in mods/music/ play alongside the disc's songs, MX vs. ATV Untamed's trick pack loads, and the mod store takes world mods.\n- Flips score the moment they start.\n- Wrecks: the wreck sounds play as in the original, a wrecked bike's suspension springs back, and a thrown rider hits the trees.\n- Geysers and rain start when the bike, not just the rider, rides through them.\n- Biplane: L1+R1 puts it back on its spawn as the original does.\n- The menus no longer slow down by rebuilding their lists every frame.\n- Phones: the speedometer, radar and menu hints stay clear of the touch controls.\n- Browser: if WebGPU fails, the page restarts on WebGL2 instead of stopping, and Settings has a log for bug reports with a Save log button.",
+          "minOSVersion": "15.0",
+          "size": 12091308,
+          "version": "0.9.5"
+        },
+        {
+          "date": "2026-10-31",
+          "downloadURL": "https://github.com/FIZL0/openmx/releases/download/v0.9.4/openmx-ios.ipa",
+          "localizedDescription": "- Linux / Steam Deck: the sound is no longer late. It now plays straight to the sound card (about 25 ms) instead of through `pw-cat`, which held 100 ms or more and drifted later the longer you played.\n- Windows: sound plays again (the sound device was closed right after it opened).\n- Steam Deck: picking your disc image no longer leaves a black screen; the game restarts itself after the pick.",
+          "minOSVersion": "15.0",
+          "size": 11826841,
+          "version": "0.9.4"
+        },
+        {
+          "date": "2026-10-31",
+          "downloadURL": "https://github.com/FIZL0/openmx/releases/download/v0.9.3/openmx-ios.ipa",
+          "localizedDescription": "- Linux / Steam Deck: `add-to-steam.sh` in the download adds openMX to Steam with its own artwork (library capsule, banner, logo and icon). On the Deck, double-click it in Desktop Mode.",
+          "minOSVersion": "15.0",
+          "size": 11827132,
+          "version": "0.9.3"
+        },
+        {
+          "date": "2026-10-31",
+          "downloadURL": "https://github.com/FIZL0/openmx/releases/download/v0.9.2/openmx-ios.ipa",
+          "localizedDescription": "- iPhone and iPad: the main menu now says when a newer openMX is out, and Download opens its page. Mod store links open in Safari too.",
+          "minOSVersion": "15.0",
+          "size": 11826668,
+          "version": "0.9.2"
+        },
+        {
+          "date": "2026-10-31",
+          "downloadURL": "https://github.com/FIZL0/openmx/releases/download/v0.9.1/openmx-ios.ipa",
+          "localizedDescription": "- openMX runs on Windows 10 and 11: unzip and drop your disc image on openmx.exe. Xbox, PlayStation (DualShock 4, DualSense) and Steam pads, sound and the in-game updater work there as on Linux.\n- The Linux download has the game's icon (openmx.png) beside it, for a launcher or a Steam shortcut.",
+          "minOSVersion": "15.0",
+          "size": 11713148,
+          "version": "0.9.1"
+        },
+        {
+          "date": "2026-10-30",
+          "downloadURL": "https://github.com/FIZL0/openmx/releases/download/v0.9.0/openmx-ios.ipa",
+          "localizedDescription": "- iPhone/iPad: a Frame Limit of 60 or 30 holds steady now; 0.2.5 still dropped the odd frame on the big world maps.",
+          "minOSVersion": "15.0",
+          "size": 11716815,
+          "version": "0.9.0"
+        },
+        {
+          "date": "2026-10-30",
+          "downloadURL": "https://github.com/FIZL0/openmx/releases/download/v0.2.5/openmx-ios.ipa",
+          "localizedDescription": "- Shadows on All no longer adds the baked hill shadows from 0.2.4; the hills look as they did before\n- iPhone/iPad: the game now fills the whole screen — the picture and the menus' backgrounds run under the Dynamic Island, the HUD and menus keep clear of the island but not of the home bar, and the home bar fades away while you play.\n- iPhone/iPad: a Frame Limit of 60 (or 30) now runs the screen at that rate, so a 120 Hz iPhone no longer judders at 60 fps.",
+          "minOSVersion": "15.0",
+          "size": 11718118,
+          "version": "0.2.5"
+        },
+        {
+          "date": "2026-10-30",
+          "downloadURL": "https://github.com/FIZL0/openmx/releases/download/v0.2.4/openmx-ios.ipa",
+          "localizedDescription": "- A wrecked rider lets go of the throttle: the engine drops to idle instead of driving on\n- The bike and rider keep their shadow while respawning\n- Players collide with each other in split screen and online: bike into bike, bike into a plane, plane into plane\n- A crash no longer scores the trick you were doing\n- FMX freestyle maps no longer throw you off or play the shootoff sound\n- Two-player split screen starts side by side\n- Game modifier and camera presets can be saved over\n- Modded maps have categories (freestyle and others), with a filter in the mod store's Browse and in the map pick\n- With Shadows on All, hills and terrain cast shadows\n- The bike's tyre no longer turns yellow on some modded maps, such as West Junction\n- The web build picks up USB and Bluetooth controllers\n- No Quit on the iPhone (close it from the app switcher); the web says \"Back to Launcher\"",
+          "minOSVersion": "15.0",
+          "size": 11724807,
+          "version": "0.2.4"
+        },
+        {
+          "date": "2026-10-30",
+          "downloadURL": "https://github.com/FIZL0/openmx/releases/download/v0.2.3/openmx-ios.ipa",
+          "localizedDescription": "- iPhone/iPad: no longer stuck at 30 fps; the game now runs up to the screen's own rate (60, or 120 on ProMotion) when the phone keeps up.\n- Mod store: texture packs — a Texture Packs tab, a Pack Order page, and uploading your own pack.\n- The two MX Unleashed worlds are now built straight from your disc.\n- A single track's radar no longer shows a map name; only worlds name their maps.",
+          "minOSVersion": "15.0",
+          "size": 11683361,
+          "version": "0.2.3"
+        },
+        {
+          "date": "2026-10-30",
+          "downloadURL": "https://github.com/FIZL0/openmx/releases/download/v0.2.2/openmx-ios.ipa",
+          "localizedDescription": "- iPhone/iPad: after a screenshot, if the controller goes quiet, a message says to tap the screen to get it working again (it stays away while the controller still works).\n- iPhone rumble: a wreck shakes the controller, or the phone.\n- Touch pad: MODIFIER sits left of BRAKE, and the iPhone's pad is laid out like the web's.\n- Shadows: Off/On/All plus a Shadow Quality of Original/Low/High; long shadows no longer vanish or pop in.\n- Worlds: disc maps draw their roads and ruts.\n- The wreck body no longer vanishes.\n- Web: the disc's songs play in the page.\n- Mod store: rules shown once, Download All, a QWERTY keyboard.\n- Show FPS option; lighter phone settings that keep shadows and fog.",
+          "minOSVersion": "15.0",
+          "size": 11513818,
+          "version": "0.2.2"
+        },
+        {
+          "date": "2026-10-30",
+          "downloadURL": "https://github.com/FIZL0/openmx/releases/download/v0.2.1/openmx-ios.ipa",
+          "localizedDescription": "- iPhone and other phones: the menu text is readable again (0.2.0 drew it as broken pieces of letters).",
+          "minOSVersion": "15.0",
+          "size": 11469877,
+          "version": "0.2.1"
+        },
+        {
+          "date": "2026-10-30",
+          "downloadURL": "https://github.com/FIZL0/openmx/releases/download/v0.2.0/openmx-ios.ipa",
+          "localizedDescription": "- Video settings have presets: Auto picks one for your device (desktop, Steam Deck, phone, browser), or choose High, Medium, Low, Deck or Phone yourself. On Auto, the first seconds of a ride lower the render scale and shadows until it runs smoothly.\n- A new app and site icon.\n- A controller that comes unplugged keeps its seat: plug it back in and it rides as the same player.\n- iPhone: the on-screen touch pad hides once the Controllers screen gives every seat to a controller.\n- Online: the teleport menu names the other players instead of showing their connection ids.\n- Mod store: every mod in your folder can be uploaded, including ones made from your own disc.\n- iPhone: the log from the previous launch is kept beside the current one, to help with bug reports.\n- The browser version recovers when the game download is cut off while loading.",
+          "minOSVersion": "15.0",
+          "size": 11470933,
+          "version": "0.2.0"
+        },
+        {
+          "date": "2026-10-29",
+          "downloadURL": "https://github.com/FIZL0/openmx/releases/download/v0.1.0/openmx-ios.ipa",
+          "localizedDescription": "- The first release of openMX. Ride MX Unleashed's free-ride worlds and race tracks with the original's bike, rider, tricks and wrecks, ported from the game and checked tick for tick against it, plus the biplane and the other machines from the pause menu's Switch To Machine.\n- Play in the browser at openmx.dev (nothing to install, phones and tablets included, with touch controls), or download it for Linux and the Steam Deck. The desktop build updates itself when a new release is out.\n- Ride together: split screen on one machine, or online with a room code or over your local network.\n- Mods: extra tracks, trick packs and music, from the mods folder or the in-game mod store.\n- iPhone and iPad: add openMX to Feather, AltStore or SideStore in one tap at openmx.dev/ios.html, then install it and get every update from the app.\n- Bring your own disc: openMX reads your own MX Unleashed (USA) disc image on your device. No game data is included or uploaded.",
+          "minOSVersion": "15.0",
+          "size": 11443412,
+          "version": "0.1.0"
+        }
+      ],
+      "screenshots": {
+        "iphone": [
+          {
+            "imageURL": "https://openmx.dev/shots/ride-free06.jpg",
+            "width": 1600,
+            "height": 900
+          },
+          {
+            "imageURL": "https://openmx.dev/shots/air-cancan.jpg",
+            "width": 1600,
+            "height": 900
+          },
+          {
+            "imageURL": "https://openmx.dev/shots/road-free09.jpg",
+            "width": 1600,
+            "height": 900
+          },
+          {
+            "imageURL": "https://openmx.dev/shots/wreck.jpg",
+            "width": 1600,
+            "height": 900
+          },
+          {
+            "imageURL": "https://openmx.dev/shots/split-4p.jpg",
+            "width": 1600,
+            "height": 900
+          },
+          {
+            "imageURL": "https://openmx.dev/shots/menu-main.jpg",
+            "width": 1600,
+            "height": 900
+          }
+        ]
+      },
+      "screenshotURLs": [
+        "https://openmx.dev/shots/ride-free06.jpg",
+        "https://openmx.dev/shots/air-cancan.jpg",
+        "https://openmx.dev/shots/road-free09.jpg",
+        "https://openmx.dev/shots/wreck.jpg",
+        "https://openmx.dev/shots/split-4p.jpg",
+        "https://openmx.dev/shots/menu-main.jpg"
+      ]
+    },
+    {
       "name": "OpenTennis",
       "bundleIdentifier": "io.github.fizl0.hst",
       "developerName": "FIZL0",
