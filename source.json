@@ -7,6 +7,23 @@
   "subtitle": "Open remasters by FIZL0",
   "apps": [
     {
+      "name": "lumen",
+      "bundleIdentifier": "io.github.fizl0.lumen",
+      "developerName": "FIZL0",
+      "category": "utilities",
+      "localizedDescription": "A remote-desktop client for Sunshine and Apollo hosts.",
+      "iconURL": "https://raw.githubusercontent.com/FIZL0/lumen/main/assets/icon/ios/AppIcon60x60@3x.png",
+      "versions": [
+        {
+          "version": "0.1.0",
+          "date": "2026-12-22",
+          "downloadURL": "https://github.com/FIZL0/lumen/releases/download/v0.1.0/lumen-ios.ipa",
+          "size": 7898605,
+          "minOSVersion": "17.0"
+        }
+      ]
+    },
+    {
       "name": "openMX",
       "bundleIdentifier": "io.github.fizl0.openmx",
       "developerName": "FIZL0",
