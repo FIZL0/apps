@@ -15,18 +15,26 @@
       "iconURL": "https://openmx.dev/icon-1024.png",
       "tintColor": "#8e0f17",
       "category": "games",
-      "version": "0.31.0",
+      "version": "0.32.0",
       "versionDate": "2026-12-22",
-      "downloadURL": "https://github.com/FIZL0/openmx/releases/download/v0.31.0/openmx-ios.ipa",
-      "size": 14711610,
+      "downloadURL": "https://github.com/FIZL0/openmx/releases/download/v0.32.0/openmx-ios.ipa",
+      "size": 14715548,
       "versions": [
         {
           "date": "2026-12-22",
-          "version": "0.31.0",
-          "downloadURL": "https://github.com/FIZL0/openmx/releases/download/v0.31.0/openmx-ios.ipa",
-          "size": 14711610,
+          "version": "0.32.0",
+          "downloadURL": "https://github.com/FIZL0/openmx/releases/download/v0.32.0/openmx-ios.ipa",
+          "size": 14715548,
           "minOSVersion": "15.0",
-          "localizedDescription": "- MX vs. ATV stadiums light the same share of their camera flashes as the original, so the crowd flashes less often.\n- The software renderer now draws far-off bushes and a disc map's ground paint the same as the GPU does.\n- With the \"original\" plants setting, MX vs. ATV plant models fade out at the distance the original uses."
+          "localizedDescription": "- The web version can now ride a streamed world you have installed, on WebGL2.\n- Bright glows such as Austin's moon now shine as strongly on the GPU renderer as in the original.\n- The software renderer now draws MX vs. ATV bushes as smoothly as the GPU does, and fades MX vs. ATV plant models out the same way it fades trees."
+        },
+        {
+          "date": "2026-12-22",
+          "downloadURL": "https://github.com/FIZL0/openmx/releases/download/v0.31.0/openmx-ios.ipa",
+          "localizedDescription": "- MX vs. ATV stadiums light the same share of their camera flashes as the original, so the crowd flashes less often.\n- The software renderer now draws far-off bushes and a disc map's ground paint the same as the GPU does.\n- With the \"original\" plants setting, MX vs. ATV plant models fade out at the distance the original uses.",
+          "minOSVersion": "15.0",
+          "size": 14711610,
+          "version": "0.31.0"
         },
         {
           "date": "2026-12-11",
