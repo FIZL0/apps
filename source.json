@@ -32,18 +32,26 @@
       "iconURL": "https://openmx.dev/icon-1024.png",
       "tintColor": "#8e0f17",
       "category": "games",
-      "version": "0.32.0",
+      "version": "0.33.0",
       "versionDate": "2026-12-22",
-      "downloadURL": "https://github.com/FIZL0/openmx/releases/download/v0.32.0/openmx-ios.ipa",
-      "size": 14715548,
+      "downloadURL": "https://github.com/FIZL0/openmx/releases/download/v0.33.0/openmx-ios.ipa",
+      "size": 14713026,
       "versions": [
         {
           "date": "2026-12-22",
-          "version": "0.32.0",
-          "downloadURL": "https://github.com/FIZL0/openmx/releases/download/v0.32.0/openmx-ios.ipa",
-          "size": 14715548,
+          "version": "0.33.0",
+          "downloadURL": "https://github.com/FIZL0/openmx/releases/download/v0.33.0/openmx-ios.ipa",
+          "size": 14713026,
           "minOSVersion": "15.0",
-          "localizedDescription": "- The web version can now ride a streamed world you have installed, on WebGL2.\n- Bright glows such as Austin's moon now shine as strongly on the GPU renderer as in the original.\n- The software renderer now draws MX vs. ATV bushes as smoothly as the GPU does, and fades MX vs. ATV plant models out the same way it fades trees."
+          "localizedDescription": "- The software renderer now lays the original's display blend over the picture, as the GPU renderer does, and in split screen across the seams between views too.\n- The software renderer now fades MX vs. ATV plant models out see-through, as the GPU renderer does."
+        },
+        {
+          "date": "2026-12-22",
+          "downloadURL": "https://github.com/FIZL0/openmx/releases/download/v0.32.0/openmx-ios.ipa",
+          "localizedDescription": "- The web version can now ride a streamed world you have installed, on WebGL2.\n- Bright glows such as Austin's moon now shine as strongly on the GPU renderer as in the original.\n- The software renderer now draws MX vs. ATV bushes as smoothly as the GPU does, and fades MX vs. ATV plant models out the same way it fades trees.",
+          "minOSVersion": "15.0",
+          "size": 14715548,
+          "version": "0.32.0"
         },
         {
           "date": "2026-12-22",
