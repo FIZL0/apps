@@ -15,10 +15,10 @@
       "iconURL": "https://raw.githubusercontent.com/FIZL0/lumen/main/assets/icon/ios/AppIcon60x60@3x.png",
       "versions": [
         {
-          "version": "0.2.2",
-          "date": "2026-12-25",
-          "downloadURL": "https://github.com/FIZL0/lumen/releases/download/v0.2.2/lumen-ios.ipa",
-          "size": 7928617,
+          "version": "0.2.4",
+          "date": "2026-12-26",
+          "downloadURL": "https://github.com/FIZL0/lumen/releases/download/v0.2.4/lumen-ios.ipa",
+          "size": 7940303,
           "minOSVersion": "17.0"
         }
       ]
