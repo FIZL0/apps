@@ -32,18 +32,26 @@
       "iconURL": "https://openmx.dev/icon-1024.png",
       "tintColor": "#8e0f17",
       "category": "games",
-      "version": "0.35.0",
-      "versionDate": "2026-12-26",
-      "downloadURL": "https://github.com/FIZL0/openmx/releases/download/v0.35.0/openmx-ios.ipa",
-      "size": 14791226,
+      "version": "0.36.0",
+      "versionDate": "2026-12-28",
+      "downloadURL": "https://github.com/FIZL0/openmx/releases/download/v0.36.0/openmx-ios.ipa",
+      "size": 15116786,
       "versions": [
         {
-          "date": "2026-12-26",
-          "version": "0.35.0",
-          "downloadURL": "https://github.com/FIZL0/openmx/releases/download/v0.35.0/openmx-ios.ipa",
-          "size": 14791226,
+          "date": "2026-12-28",
+          "version": "0.36.0",
+          "downloadURL": "https://github.com/FIZL0/openmx/releases/download/v0.36.0/openmx-ios.ipa",
+          "size": 15116786,
           "minOSVersion": "15.0",
-          "localizedDescription": "- The big screens in the MX vs. ATV and Untamed stadiums were blank white. They now show a live picture of your own view, as in the original games. In split screen, each player's view has its own picture. Works with and without a graphics card.\n- On MX vs. ATV tracks, far bushes and plants are now lit on the side the sun is on and shaded on the other, like the original. Before, they were lit evenly all round, and some looked too pale."
+          "localizedDescription": "- Uploading a mod to the mod store works again. Hugging Face, which hosts the store, changed how uploads must be sent, so uploads from most players were refused.\n- When a mod upload fails near the end, Upload again skips the parts that are already on the store. If the store refuses an upload, you see its reason in plain words.\n- MXA Track Studio tracks now come with their ground texture, props and stadium, and solid props stop the bike. Models you imported in Track Studio show their PNG or JPEG pictures. Tracks you already have in `mods/tracks` are updated by themselves. Stadiums and many props take their looks from the MX vs. ATV track mods you have installed; without them you get plain stand-ins.\n- MX vs. ATV stadium camera flashes now burst as a stunt starts, landed or not, and for AI riders' stunts too, as in the original. Rivals who finish after the last player no longer set them off.\n- After a crash, the rider's arms settle back on the bars as in the original.\n- MX vs. ATV and Untamed quads crash more like the original: the riding controls let go at the moment of the crash, and the quad's weight shifts as it should."
+        },
+        {
+          "date": "2026-12-26",
+          "downloadURL": "https://github.com/FIZL0/openmx/releases/download/v0.35.0/openmx-ios.ipa",
+          "localizedDescription": "- The big screens in the MX vs. ATV and Untamed stadiums were blank white. They now show a live picture of your own view, as in the original games. In split screen, each player's view has its own picture. Works with and without a graphics card.\n- On MX vs. ATV tracks, far bushes and plants are now lit on the side the sun is on and shaded on the other, like the original. Before, they were lit evenly all round, and some looked too pale.",
+          "minOSVersion": "15.0",
+          "size": 14791226,
+          "version": "0.35.0"
         },
         {
           "date": "2026-12-25",
